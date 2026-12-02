@@ -1,0 +1,17 @@
+{
+  "model": "swin_tiny_patch4_window7_224.ms_in1k",
+  "library": "timm 1.0.31",
+  "weights": "timm ImageNet-1k pretrained weights for the tag above (Hugging Face Hub)",
+  "input": "RGB, resized to 224x224 (bilinear), scaled to 0-1, ImageNet mean/std normalisation",
+  "classification_head": "removed (num_classes=0); output is the pooled feature vector",
+  "trained_or_fine_tuned": false,
+  "dim": 768,
+  "params_millions": 27.52,
+  "ms_per_image": {
+    "train": 13.24,
+    "val": 14.46,
+    "test": 13.71
+  },
+  "peak_gpu_memory_mb": 1075.8,
+  "device": "NVIDIA GeForce RTX 3070 Laptop GPU"
+}
