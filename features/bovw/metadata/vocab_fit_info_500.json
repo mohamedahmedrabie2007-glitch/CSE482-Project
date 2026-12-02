@@ -1,0 +1,8 @@
+{
+  "K": 500,
+  "fit_time_s": 26.008640961999845,
+  "n_descriptors_used": 541286,
+  "fit_split": "train",
+  "max_desc_per_image": 200,
+  "seed": 42
+}

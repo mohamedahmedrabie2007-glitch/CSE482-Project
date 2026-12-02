@@ -1,0 +1,20 @@
+{
+  "100": {
+    "val_acc_1nn": 0.07472826086956522,
+    "vocab_fit_time_s": 5.521528296999804,
+    "n_descriptors_used_for_vocab": 541286,
+    "histogram_time_per_image_s": 0.0004126378076087487
+  },
+  "200": {
+    "val_acc_1nn": 0.06657608695652174,
+    "vocab_fit_time_s": 12.948647218000133,
+    "n_descriptors_used_for_vocab": 541286,
+    "histogram_time_per_image_s": 0.0005821522554347656
+  },
+  "500": {
+    "val_acc_1nn": 0.06385869565217392,
+    "vocab_fit_time_s": 26.008640961999845,
+    "n_descriptors_used_for_vocab": 541286,
+    "histogram_time_per_image_s": 0.001066832507336936
+  }
+}
