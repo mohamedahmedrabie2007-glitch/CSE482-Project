@@ -1,0 +1,3402 @@
+[
+  {
+    "index": 0,
+    "name": "color_R_mean",
+    "method": "Handcrafted_Colour",
+    "how_computed": "mean of R channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 1,
+    "name": "color_R_std",
+    "method": "Handcrafted_Colour",
+    "how_computed": "std of R channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 2,
+    "name": "color_R_skew",
+    "method": "Handcrafted_Colour",
+    "how_computed": "skew of R channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 3,
+    "name": "color_R_kurt",
+    "method": "Handcrafted_Colour",
+    "how_computed": "kurt of R channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 4,
+    "name": "color_G_mean",
+    "method": "Handcrafted_Colour",
+    "how_computed": "mean of G channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 5,
+    "name": "color_G_std",
+    "method": "Handcrafted_Colour",
+    "how_computed": "std of G channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 6,
+    "name": "color_G_skew",
+    "method": "Handcrafted_Colour",
+    "how_computed": "skew of G channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 7,
+    "name": "color_G_kurt",
+    "method": "Handcrafted_Colour",
+    "how_computed": "kurt of G channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 8,
+    "name": "color_B_mean",
+    "method": "Handcrafted_Colour",
+    "how_computed": "mean of B channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 9,
+    "name": "color_B_std",
+    "method": "Handcrafted_Colour",
+    "how_computed": "std of B channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 10,
+    "name": "color_B_skew",
+    "method": "Handcrafted_Colour",
+    "how_computed": "skew of B channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 11,
+    "name": "color_B_kurt",
+    "method": "Handcrafted_Colour",
+    "how_computed": "kurt of B channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 12,
+    "name": "color_H_mean",
+    "method": "Handcrafted_Colour",
+    "how_computed": "mean of H channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 13,
+    "name": "color_H_std",
+    "method": "Handcrafted_Colour",
+    "how_computed": "std of H channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 14,
+    "name": "color_H_skew",
+    "method": "Handcrafted_Colour",
+    "how_computed": "skew of H channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 15,
+    "name": "color_H_kurt",
+    "method": "Handcrafted_Colour",
+    "how_computed": "kurt of H channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 16,
+    "name": "color_S_mean",
+    "method": "Handcrafted_Colour",
+    "how_computed": "mean of S channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 17,
+    "name": "color_S_std",
+    "method": "Handcrafted_Colour",
+    "how_computed": "std of S channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 18,
+    "name": "color_S_skew",
+    "method": "Handcrafted_Colour",
+    "how_computed": "skew of S channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 19,
+    "name": "color_S_kurt",
+    "method": "Handcrafted_Colour",
+    "how_computed": "kurt of S channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 20,
+    "name": "color_V_mean",
+    "method": "Handcrafted_Colour",
+    "how_computed": "mean of V channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 21,
+    "name": "color_V_std",
+    "method": "Handcrafted_Colour",
+    "how_computed": "std of V channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 22,
+    "name": "color_V_skew",
+    "method": "Handcrafted_Colour",
+    "how_computed": "skew of V channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 23,
+    "name": "color_V_kurt",
+    "method": "Handcrafted_Colour",
+    "how_computed": "kurt of V channel",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 24,
+    "name": "color_R_bin0",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 25,
+    "name": "color_R_bin1",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 26,
+    "name": "color_R_bin2",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 27,
+    "name": "color_R_bin3",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 28,
+    "name": "color_R_bin4",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 29,
+    "name": "color_R_bin5",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 30,
+    "name": "color_R_bin6",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 31,
+    "name": "color_R_bin7",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 32,
+    "name": "color_R_bin8",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 33,
+    "name": "color_R_bin9",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 34,
+    "name": "color_R_bin10",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 35,
+    "name": "color_R_bin11",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 36,
+    "name": "color_R_bin12",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 37,
+    "name": "color_R_bin13",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 38,
+    "name": "color_R_bin14",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 39,
+    "name": "color_R_bin15",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized R histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 40,
+    "name": "color_G_bin0",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 41,
+    "name": "color_G_bin1",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 42,
+    "name": "color_G_bin2",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 43,
+    "name": "color_G_bin3",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 44,
+    "name": "color_G_bin4",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 45,
+    "name": "color_G_bin5",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 46,
+    "name": "color_G_bin6",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 47,
+    "name": "color_G_bin7",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 48,
+    "name": "color_G_bin8",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 49,
+    "name": "color_G_bin9",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 50,
+    "name": "color_G_bin10",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 51,
+    "name": "color_G_bin11",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 52,
+    "name": "color_G_bin12",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 53,
+    "name": "color_G_bin13",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 54,
+    "name": "color_G_bin14",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 55,
+    "name": "color_G_bin15",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized G histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 56,
+    "name": "color_B_bin0",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 57,
+    "name": "color_B_bin1",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 58,
+    "name": "color_B_bin2",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 59,
+    "name": "color_B_bin3",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 60,
+    "name": "color_B_bin4",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 61,
+    "name": "color_B_bin5",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 62,
+    "name": "color_B_bin6",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 63,
+    "name": "color_B_bin7",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 64,
+    "name": "color_B_bin8",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 65,
+    "name": "color_B_bin9",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 66,
+    "name": "color_B_bin10",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 67,
+    "name": "color_B_bin11",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 68,
+    "name": "color_B_bin12",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 69,
+    "name": "color_B_bin13",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 70,
+    "name": "color_B_bin14",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 71,
+    "name": "color_B_bin15",
+    "method": "Handcrafted_Colour",
+    "how_computed": "16-bin normalized B histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 72,
+    "name": "color_H_bin0",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 73,
+    "name": "color_H_bin1",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 74,
+    "name": "color_H_bin2",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 75,
+    "name": "color_H_bin3",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 76,
+    "name": "color_H_bin4",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 77,
+    "name": "color_H_bin5",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 78,
+    "name": "color_H_bin6",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 79,
+    "name": "color_H_bin7",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 80,
+    "name": "color_H_bin8",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 81,
+    "name": "color_H_bin9",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 82,
+    "name": "color_H_bin10",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 83,
+    "name": "color_H_bin11",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 84,
+    "name": "color_H_bin12",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 85,
+    "name": "color_H_bin13",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 86,
+    "name": "color_H_bin14",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 87,
+    "name": "color_H_bin15",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 88,
+    "name": "color_H_bin16",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 89,
+    "name": "color_H_bin17",
+    "method": "Handcrafted_Colour",
+    "how_computed": "18-bin normalized Hue histogram",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 90,
+    "name": "lbp_global_bin0",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 91,
+    "name": "lbp_global_bin1",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 92,
+    "name": "lbp_global_bin2",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 93,
+    "name": "lbp_global_bin3",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 94,
+    "name": "lbp_global_bin4",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 95,
+    "name": "lbp_global_bin5",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 96,
+    "name": "lbp_global_bin6",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 97,
+    "name": "lbp_global_bin7",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 98,
+    "name": "lbp_global_bin8",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 99,
+    "name": "lbp_global_bin9",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 100,
+    "name": "lbp_global_bin10",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 101,
+    "name": "lbp_global_bin11",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 102,
+    "name": "lbp_global_bin12",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 103,
+    "name": "lbp_global_bin13",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 104,
+    "name": "lbp_global_bin14",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 105,
+    "name": "lbp_global_bin15",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 106,
+    "name": "lbp_global_bin16",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 107,
+    "name": "lbp_global_bin17",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 108,
+    "name": "lbp_global_bin18",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 109,
+    "name": "lbp_global_bin19",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 110,
+    "name": "lbp_global_bin20",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 111,
+    "name": "lbp_global_bin21",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 112,
+    "name": "lbp_global_bin22",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 113,
+    "name": "lbp_global_bin23",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 114,
+    "name": "lbp_global_bin24",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 115,
+    "name": "lbp_global_bin25",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 116,
+    "name": "lbp_global_bin26",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 117,
+    "name": "lbp_global_bin27",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 118,
+    "name": "lbp_global_bin28",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 119,
+    "name": "lbp_global_bin29",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 120,
+    "name": "lbp_global_bin30",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 121,
+    "name": "lbp_global_bin31",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 122,
+    "name": "lbp_global_bin32",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 123,
+    "name": "lbp_global_bin33",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 124,
+    "name": "lbp_global_bin34",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 125,
+    "name": "lbp_global_bin35",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 126,
+    "name": "lbp_global_bin36",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 127,
+    "name": "lbp_global_bin37",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 128,
+    "name": "lbp_global_bin38",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 129,
+    "name": "lbp_global_bin39",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 130,
+    "name": "lbp_global_bin40",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 131,
+    "name": "lbp_global_bin41",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 132,
+    "name": "lbp_global_bin42",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 133,
+    "name": "lbp_global_bin43",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 134,
+    "name": "lbp_global_bin44",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 135,
+    "name": "lbp_global_bin45",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 136,
+    "name": "lbp_global_bin46",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 137,
+    "name": "lbp_global_bin47",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 138,
+    "name": "lbp_global_bin48",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 139,
+    "name": "lbp_global_bin49",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 140,
+    "name": "lbp_global_bin50",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 141,
+    "name": "lbp_global_bin51",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 142,
+    "name": "lbp_global_bin52",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 143,
+    "name": "lbp_global_bin53",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 144,
+    "name": "lbp_global_bin54",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 145,
+    "name": "lbp_global_bin55",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 146,
+    "name": "lbp_global_bin56",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 147,
+    "name": "lbp_global_bin57",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 148,
+    "name": "lbp_global_bin58",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on global",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 149,
+    "name": "lbp_top_left_bin0",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 150,
+    "name": "lbp_top_left_bin1",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 151,
+    "name": "lbp_top_left_bin2",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 152,
+    "name": "lbp_top_left_bin3",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 153,
+    "name": "lbp_top_left_bin4",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 154,
+    "name": "lbp_top_left_bin5",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 155,
+    "name": "lbp_top_left_bin6",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 156,
+    "name": "lbp_top_left_bin7",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 157,
+    "name": "lbp_top_left_bin8",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 158,
+    "name": "lbp_top_left_bin9",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 159,
+    "name": "lbp_top_left_bin10",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 160,
+    "name": "lbp_top_left_bin11",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 161,
+    "name": "lbp_top_left_bin12",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 162,
+    "name": "lbp_top_left_bin13",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 163,
+    "name": "lbp_top_left_bin14",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 164,
+    "name": "lbp_top_left_bin15",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 165,
+    "name": "lbp_top_left_bin16",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 166,
+    "name": "lbp_top_left_bin17",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 167,
+    "name": "lbp_top_left_bin18",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 168,
+    "name": "lbp_top_left_bin19",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 169,
+    "name": "lbp_top_left_bin20",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 170,
+    "name": "lbp_top_left_bin21",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 171,
+    "name": "lbp_top_left_bin22",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 172,
+    "name": "lbp_top_left_bin23",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 173,
+    "name": "lbp_top_left_bin24",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 174,
+    "name": "lbp_top_left_bin25",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 175,
+    "name": "lbp_top_left_bin26",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 176,
+    "name": "lbp_top_left_bin27",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 177,
+    "name": "lbp_top_left_bin28",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 178,
+    "name": "lbp_top_left_bin29",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 179,
+    "name": "lbp_top_left_bin30",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 180,
+    "name": "lbp_top_left_bin31",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 181,
+    "name": "lbp_top_left_bin32",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 182,
+    "name": "lbp_top_left_bin33",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 183,
+    "name": "lbp_top_left_bin34",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 184,
+    "name": "lbp_top_left_bin35",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 185,
+    "name": "lbp_top_left_bin36",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 186,
+    "name": "lbp_top_left_bin37",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 187,
+    "name": "lbp_top_left_bin38",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 188,
+    "name": "lbp_top_left_bin39",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 189,
+    "name": "lbp_top_left_bin40",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 190,
+    "name": "lbp_top_left_bin41",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 191,
+    "name": "lbp_top_left_bin42",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 192,
+    "name": "lbp_top_left_bin43",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 193,
+    "name": "lbp_top_left_bin44",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 194,
+    "name": "lbp_top_left_bin45",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 195,
+    "name": "lbp_top_left_bin46",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 196,
+    "name": "lbp_top_left_bin47",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 197,
+    "name": "lbp_top_left_bin48",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 198,
+    "name": "lbp_top_left_bin49",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 199,
+    "name": "lbp_top_left_bin50",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 200,
+    "name": "lbp_top_left_bin51",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 201,
+    "name": "lbp_top_left_bin52",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 202,
+    "name": "lbp_top_left_bin53",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 203,
+    "name": "lbp_top_left_bin54",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 204,
+    "name": "lbp_top_left_bin55",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 205,
+    "name": "lbp_top_left_bin56",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 206,
+    "name": "lbp_top_left_bin57",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 207,
+    "name": "lbp_top_left_bin58",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 208,
+    "name": "lbp_top_right_bin0",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 209,
+    "name": "lbp_top_right_bin1",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 210,
+    "name": "lbp_top_right_bin2",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 211,
+    "name": "lbp_top_right_bin3",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 212,
+    "name": "lbp_top_right_bin4",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 213,
+    "name": "lbp_top_right_bin5",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 214,
+    "name": "lbp_top_right_bin6",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 215,
+    "name": "lbp_top_right_bin7",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 216,
+    "name": "lbp_top_right_bin8",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 217,
+    "name": "lbp_top_right_bin9",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 218,
+    "name": "lbp_top_right_bin10",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 219,
+    "name": "lbp_top_right_bin11",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 220,
+    "name": "lbp_top_right_bin12",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 221,
+    "name": "lbp_top_right_bin13",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 222,
+    "name": "lbp_top_right_bin14",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 223,
+    "name": "lbp_top_right_bin15",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 224,
+    "name": "lbp_top_right_bin16",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 225,
+    "name": "lbp_top_right_bin17",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 226,
+    "name": "lbp_top_right_bin18",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 227,
+    "name": "lbp_top_right_bin19",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 228,
+    "name": "lbp_top_right_bin20",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 229,
+    "name": "lbp_top_right_bin21",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 230,
+    "name": "lbp_top_right_bin22",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 231,
+    "name": "lbp_top_right_bin23",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 232,
+    "name": "lbp_top_right_bin24",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 233,
+    "name": "lbp_top_right_bin25",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 234,
+    "name": "lbp_top_right_bin26",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 235,
+    "name": "lbp_top_right_bin27",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 236,
+    "name": "lbp_top_right_bin28",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 237,
+    "name": "lbp_top_right_bin29",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 238,
+    "name": "lbp_top_right_bin30",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 239,
+    "name": "lbp_top_right_bin31",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 240,
+    "name": "lbp_top_right_bin32",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 241,
+    "name": "lbp_top_right_bin33",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 242,
+    "name": "lbp_top_right_bin34",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 243,
+    "name": "lbp_top_right_bin35",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 244,
+    "name": "lbp_top_right_bin36",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 245,
+    "name": "lbp_top_right_bin37",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 246,
+    "name": "lbp_top_right_bin38",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 247,
+    "name": "lbp_top_right_bin39",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 248,
+    "name": "lbp_top_right_bin40",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 249,
+    "name": "lbp_top_right_bin41",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 250,
+    "name": "lbp_top_right_bin42",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 251,
+    "name": "lbp_top_right_bin43",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 252,
+    "name": "lbp_top_right_bin44",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 253,
+    "name": "lbp_top_right_bin45",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 254,
+    "name": "lbp_top_right_bin46",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 255,
+    "name": "lbp_top_right_bin47",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 256,
+    "name": "lbp_top_right_bin48",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 257,
+    "name": "lbp_top_right_bin49",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 258,
+    "name": "lbp_top_right_bin50",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 259,
+    "name": "lbp_top_right_bin51",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 260,
+    "name": "lbp_top_right_bin52",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 261,
+    "name": "lbp_top_right_bin53",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 262,
+    "name": "lbp_top_right_bin54",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 263,
+    "name": "lbp_top_right_bin55",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 264,
+    "name": "lbp_top_right_bin56",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 265,
+    "name": "lbp_top_right_bin57",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 266,
+    "name": "lbp_top_right_bin58",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on top_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 267,
+    "name": "lbp_bottom_left_bin0",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 268,
+    "name": "lbp_bottom_left_bin1",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 269,
+    "name": "lbp_bottom_left_bin2",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 270,
+    "name": "lbp_bottom_left_bin3",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 271,
+    "name": "lbp_bottom_left_bin4",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 272,
+    "name": "lbp_bottom_left_bin5",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 273,
+    "name": "lbp_bottom_left_bin6",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 274,
+    "name": "lbp_bottom_left_bin7",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 275,
+    "name": "lbp_bottom_left_bin8",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 276,
+    "name": "lbp_bottom_left_bin9",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 277,
+    "name": "lbp_bottom_left_bin10",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 278,
+    "name": "lbp_bottom_left_bin11",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 279,
+    "name": "lbp_bottom_left_bin12",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 280,
+    "name": "lbp_bottom_left_bin13",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 281,
+    "name": "lbp_bottom_left_bin14",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 282,
+    "name": "lbp_bottom_left_bin15",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 283,
+    "name": "lbp_bottom_left_bin16",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 284,
+    "name": "lbp_bottom_left_bin17",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 285,
+    "name": "lbp_bottom_left_bin18",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 286,
+    "name": "lbp_bottom_left_bin19",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 287,
+    "name": "lbp_bottom_left_bin20",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 288,
+    "name": "lbp_bottom_left_bin21",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 289,
+    "name": "lbp_bottom_left_bin22",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 290,
+    "name": "lbp_bottom_left_bin23",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 291,
+    "name": "lbp_bottom_left_bin24",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 292,
+    "name": "lbp_bottom_left_bin25",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 293,
+    "name": "lbp_bottom_left_bin26",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 294,
+    "name": "lbp_bottom_left_bin27",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 295,
+    "name": "lbp_bottom_left_bin28",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 296,
+    "name": "lbp_bottom_left_bin29",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 297,
+    "name": "lbp_bottom_left_bin30",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 298,
+    "name": "lbp_bottom_left_bin31",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 299,
+    "name": "lbp_bottom_left_bin32",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 300,
+    "name": "lbp_bottom_left_bin33",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 301,
+    "name": "lbp_bottom_left_bin34",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 302,
+    "name": "lbp_bottom_left_bin35",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 303,
+    "name": "lbp_bottom_left_bin36",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 304,
+    "name": "lbp_bottom_left_bin37",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 305,
+    "name": "lbp_bottom_left_bin38",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 306,
+    "name": "lbp_bottom_left_bin39",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 307,
+    "name": "lbp_bottom_left_bin40",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 308,
+    "name": "lbp_bottom_left_bin41",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 309,
+    "name": "lbp_bottom_left_bin42",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 310,
+    "name": "lbp_bottom_left_bin43",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 311,
+    "name": "lbp_bottom_left_bin44",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 312,
+    "name": "lbp_bottom_left_bin45",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 313,
+    "name": "lbp_bottom_left_bin46",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 314,
+    "name": "lbp_bottom_left_bin47",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 315,
+    "name": "lbp_bottom_left_bin48",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 316,
+    "name": "lbp_bottom_left_bin49",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 317,
+    "name": "lbp_bottom_left_bin50",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 318,
+    "name": "lbp_bottom_left_bin51",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 319,
+    "name": "lbp_bottom_left_bin52",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 320,
+    "name": "lbp_bottom_left_bin53",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 321,
+    "name": "lbp_bottom_left_bin54",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 322,
+    "name": "lbp_bottom_left_bin55",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 323,
+    "name": "lbp_bottom_left_bin56",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 324,
+    "name": "lbp_bottom_left_bin57",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 325,
+    "name": "lbp_bottom_left_bin58",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 326,
+    "name": "lbp_bottom_right_bin0",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 327,
+    "name": "lbp_bottom_right_bin1",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 328,
+    "name": "lbp_bottom_right_bin2",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 329,
+    "name": "lbp_bottom_right_bin3",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 330,
+    "name": "lbp_bottom_right_bin4",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 331,
+    "name": "lbp_bottom_right_bin5",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 332,
+    "name": "lbp_bottom_right_bin6",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 333,
+    "name": "lbp_bottom_right_bin7",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 334,
+    "name": "lbp_bottom_right_bin8",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 335,
+    "name": "lbp_bottom_right_bin9",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 336,
+    "name": "lbp_bottom_right_bin10",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 337,
+    "name": "lbp_bottom_right_bin11",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 338,
+    "name": "lbp_bottom_right_bin12",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 339,
+    "name": "lbp_bottom_right_bin13",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 340,
+    "name": "lbp_bottom_right_bin14",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 341,
+    "name": "lbp_bottom_right_bin15",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 342,
+    "name": "lbp_bottom_right_bin16",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 343,
+    "name": "lbp_bottom_right_bin17",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 344,
+    "name": "lbp_bottom_right_bin18",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 345,
+    "name": "lbp_bottom_right_bin19",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 346,
+    "name": "lbp_bottom_right_bin20",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 347,
+    "name": "lbp_bottom_right_bin21",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 348,
+    "name": "lbp_bottom_right_bin22",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 349,
+    "name": "lbp_bottom_right_bin23",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 350,
+    "name": "lbp_bottom_right_bin24",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 351,
+    "name": "lbp_bottom_right_bin25",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 352,
+    "name": "lbp_bottom_right_bin26",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 353,
+    "name": "lbp_bottom_right_bin27",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 354,
+    "name": "lbp_bottom_right_bin28",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 355,
+    "name": "lbp_bottom_right_bin29",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 356,
+    "name": "lbp_bottom_right_bin30",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 357,
+    "name": "lbp_bottom_right_bin31",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 358,
+    "name": "lbp_bottom_right_bin32",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 359,
+    "name": "lbp_bottom_right_bin33",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 360,
+    "name": "lbp_bottom_right_bin34",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 361,
+    "name": "lbp_bottom_right_bin35",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 362,
+    "name": "lbp_bottom_right_bin36",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 363,
+    "name": "lbp_bottom_right_bin37",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 364,
+    "name": "lbp_bottom_right_bin38",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 365,
+    "name": "lbp_bottom_right_bin39",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 366,
+    "name": "lbp_bottom_right_bin40",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 367,
+    "name": "lbp_bottom_right_bin41",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 368,
+    "name": "lbp_bottom_right_bin42",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 369,
+    "name": "lbp_bottom_right_bin43",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 370,
+    "name": "lbp_bottom_right_bin44",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 371,
+    "name": "lbp_bottom_right_bin45",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 372,
+    "name": "lbp_bottom_right_bin46",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 373,
+    "name": "lbp_bottom_right_bin47",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 374,
+    "name": "lbp_bottom_right_bin48",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 375,
+    "name": "lbp_bottom_right_bin49",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 376,
+    "name": "lbp_bottom_right_bin50",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 377,
+    "name": "lbp_bottom_right_bin51",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 378,
+    "name": "lbp_bottom_right_bin52",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 379,
+    "name": "lbp_bottom_right_bin53",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 380,
+    "name": "lbp_bottom_right_bin54",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 381,
+    "name": "lbp_bottom_right_bin55",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 382,
+    "name": "lbp_bottom_right_bin56",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 383,
+    "name": "lbp_bottom_right_bin57",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 384,
+    "name": "lbp_bottom_right_bin58",
+    "method": "Handcrafted_LBP",
+    "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 385,
+    "name": "glcm_d1_a0_contrast",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM contrast, d=1, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 386,
+    "name": "glcm_d1_a0_homogeneity",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM homogeneity, d=1, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 387,
+    "name": "glcm_d1_a0_energy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM energy, d=1, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 388,
+    "name": "glcm_d1_a0_correlation",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM correlation, d=1, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 389,
+    "name": "glcm_d1_a0_entropy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM entropy, d=1, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 390,
+    "name": "glcm_d1_a45_contrast",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM contrast, d=1, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 391,
+    "name": "glcm_d1_a45_homogeneity",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM homogeneity, d=1, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 392,
+    "name": "glcm_d1_a45_energy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM energy, d=1, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 393,
+    "name": "glcm_d1_a45_correlation",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM correlation, d=1, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 394,
+    "name": "glcm_d1_a45_entropy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM entropy, d=1, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 395,
+    "name": "glcm_d1_a90_contrast",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM contrast, d=1, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 396,
+    "name": "glcm_d1_a90_homogeneity",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM homogeneity, d=1, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 397,
+    "name": "glcm_d1_a90_energy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM energy, d=1, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 398,
+    "name": "glcm_d1_a90_correlation",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM correlation, d=1, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 399,
+    "name": "glcm_d1_a90_entropy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM entropy, d=1, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 400,
+    "name": "glcm_d1_a135_contrast",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM contrast, d=1, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 401,
+    "name": "glcm_d1_a135_homogeneity",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM homogeneity, d=1, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 402,
+    "name": "glcm_d1_a135_energy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM energy, d=1, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 403,
+    "name": "glcm_d1_a135_correlation",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM correlation, d=1, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 404,
+    "name": "glcm_d1_a135_entropy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM entropy, d=1, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 405,
+    "name": "glcm_d2_a0_contrast",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM contrast, d=2, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 406,
+    "name": "glcm_d2_a0_homogeneity",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM homogeneity, d=2, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 407,
+    "name": "glcm_d2_a0_energy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM energy, d=2, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 408,
+    "name": "glcm_d2_a0_correlation",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM correlation, d=2, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 409,
+    "name": "glcm_d2_a0_entropy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM entropy, d=2, angle=0",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 410,
+    "name": "glcm_d2_a45_contrast",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM contrast, d=2, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 411,
+    "name": "glcm_d2_a45_homogeneity",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM homogeneity, d=2, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 412,
+    "name": "glcm_d2_a45_energy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM energy, d=2, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 413,
+    "name": "glcm_d2_a45_correlation",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM correlation, d=2, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 414,
+    "name": "glcm_d2_a45_entropy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM entropy, d=2, angle=45",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 415,
+    "name": "glcm_d2_a90_contrast",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM contrast, d=2, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 416,
+    "name": "glcm_d2_a90_homogeneity",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM homogeneity, d=2, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 417,
+    "name": "glcm_d2_a90_energy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM energy, d=2, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 418,
+    "name": "glcm_d2_a90_correlation",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM correlation, d=2, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 419,
+    "name": "glcm_d2_a90_entropy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM entropy, d=2, angle=90",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 420,
+    "name": "glcm_d2_a135_contrast",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM contrast, d=2, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 421,
+    "name": "glcm_d2_a135_homogeneity",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM homogeneity, d=2, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 422,
+    "name": "glcm_d2_a135_energy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM energy, d=2, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 423,
+    "name": "glcm_d2_a135_correlation",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM correlation, d=2, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  },
+  {
+    "index": 424,
+    "name": "glcm_d2_a135_entropy",
+    "method": "Handcrafted_GLCM",
+    "how_computed": "16-level GLCM entropy, d=2, angle=135",
+    "preprocessing": "resize_96x96",
+    "resolution": "96x96"
+  }
+]
