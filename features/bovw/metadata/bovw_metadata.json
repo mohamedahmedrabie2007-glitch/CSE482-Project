@@ -1,0 +1,29 @@
+{
+  "method": "BoVW",
+  "selected_K": 100,
+  "candidate_K": [
+    100,
+    200,
+    500
+  ],
+  "seed": 42,
+  "resolution": 224,
+  "max_desc_per_image_for_vocab": 200,
+  "kmeans": "sklearn MiniBatchKMeans(batch_size=4096, n_init=3, max_iter=100)",
+  "selection_classifier": "1-NN, Euclidean, TRAIN-standardised features",
+  "selection_split": "val",
+  "vocabulary_fit_split": "train",
+  "test_used_for_decisions": false,
+  "split_sizes": {
+    "train": 2944,
+    "val": 736,
+    "test": 3669
+  },
+  "feature_matrix_MB": {
+    "train": 1.1776,
+    "val": 0.2944,
+    "test": 1.4676
+  },
+  "total_runtime_s": 279.148149657,
+  "image_dir": "/content/CSE482-Project/data/oxford-iiit-pet/images"
+}

@@ -1,0 +1,802 @@
+[
+  {
+    "index": 0,
+    "name": "bovw_word_000",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 0 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 1,
+    "name": "bovw_word_001",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 1 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 2,
+    "name": "bovw_word_002",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 2 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 3,
+    "name": "bovw_word_003",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 3 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 4,
+    "name": "bovw_word_004",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 4 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 5,
+    "name": "bovw_word_005",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 5 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 6,
+    "name": "bovw_word_006",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 6 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 7,
+    "name": "bovw_word_007",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 7 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 8,
+    "name": "bovw_word_008",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 8 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 9,
+    "name": "bovw_word_009",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 9 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 10,
+    "name": "bovw_word_010",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 10 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 11,
+    "name": "bovw_word_011",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 11 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 12,
+    "name": "bovw_word_012",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 12 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 13,
+    "name": "bovw_word_013",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 13 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 14,
+    "name": "bovw_word_014",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 14 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 15,
+    "name": "bovw_word_015",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 15 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 16,
+    "name": "bovw_word_016",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 16 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 17,
+    "name": "bovw_word_017",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 17 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 18,
+    "name": "bovw_word_018",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 18 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 19,
+    "name": "bovw_word_019",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 19 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 20,
+    "name": "bovw_word_020",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 20 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 21,
+    "name": "bovw_word_021",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 21 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 22,
+    "name": "bovw_word_022",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 22 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 23,
+    "name": "bovw_word_023",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 23 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 24,
+    "name": "bovw_word_024",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 24 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 25,
+    "name": "bovw_word_025",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 25 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 26,
+    "name": "bovw_word_026",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 26 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 27,
+    "name": "bovw_word_027",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 27 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 28,
+    "name": "bovw_word_028",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 28 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 29,
+    "name": "bovw_word_029",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 29 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 30,
+    "name": "bovw_word_030",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 30 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 31,
+    "name": "bovw_word_031",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 31 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 32,
+    "name": "bovw_word_032",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 32 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 33,
+    "name": "bovw_word_033",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 33 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 34,
+    "name": "bovw_word_034",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 34 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 35,
+    "name": "bovw_word_035",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 35 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 36,
+    "name": "bovw_word_036",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 36 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 37,
+    "name": "bovw_word_037",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 37 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 38,
+    "name": "bovw_word_038",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 38 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 39,
+    "name": "bovw_word_039",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 39 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 40,
+    "name": "bovw_word_040",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 40 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 41,
+    "name": "bovw_word_041",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 41 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 42,
+    "name": "bovw_word_042",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 42 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 43,
+    "name": "bovw_word_043",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 43 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 44,
+    "name": "bovw_word_044",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 44 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 45,
+    "name": "bovw_word_045",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 45 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 46,
+    "name": "bovw_word_046",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 46 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 47,
+    "name": "bovw_word_047",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 47 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 48,
+    "name": "bovw_word_048",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 48 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 49,
+    "name": "bovw_word_049",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 49 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 50,
+    "name": "bovw_word_050",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 50 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 51,
+    "name": "bovw_word_051",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 51 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 52,
+    "name": "bovw_word_052",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 52 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 53,
+    "name": "bovw_word_053",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 53 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 54,
+    "name": "bovw_word_054",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 54 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 55,
+    "name": "bovw_word_055",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 55 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 56,
+    "name": "bovw_word_056",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 56 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 57,
+    "name": "bovw_word_057",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 57 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 58,
+    "name": "bovw_word_058",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 58 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 59,
+    "name": "bovw_word_059",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 59 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 60,
+    "name": "bovw_word_060",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 60 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 61,
+    "name": "bovw_word_061",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 61 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 62,
+    "name": "bovw_word_062",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 62 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 63,
+    "name": "bovw_word_063",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 63 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 64,
+    "name": "bovw_word_064",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 64 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 65,
+    "name": "bovw_word_065",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 65 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 66,
+    "name": "bovw_word_066",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 66 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 67,
+    "name": "bovw_word_067",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 67 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 68,
+    "name": "bovw_word_068",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 68 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 69,
+    "name": "bovw_word_069",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 69 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 70,
+    "name": "bovw_word_070",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 70 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 71,
+    "name": "bovw_word_071",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 71 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 72,
+    "name": "bovw_word_072",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 72 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 73,
+    "name": "bovw_word_073",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 73 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 74,
+    "name": "bovw_word_074",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 74 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 75,
+    "name": "bovw_word_075",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 75 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 76,
+    "name": "bovw_word_076",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 76 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 77,
+    "name": "bovw_word_077",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 77 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 78,
+    "name": "bovw_word_078",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 78 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 79,
+    "name": "bovw_word_079",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 79 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 80,
+    "name": "bovw_word_080",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 80 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 81,
+    "name": "bovw_word_081",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 81 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 82,
+    "name": "bovw_word_082",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 82 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 83,
+    "name": "bovw_word_083",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 83 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 84,
+    "name": "bovw_word_084",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 84 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 85,
+    "name": "bovw_word_085",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 85 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 86,
+    "name": "bovw_word_086",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 86 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 87,
+    "name": "bovw_word_087",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 87 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 88,
+    "name": "bovw_word_088",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 88 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 89,
+    "name": "bovw_word_089",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 89 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 90,
+    "name": "bovw_word_090",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 90 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 91,
+    "name": "bovw_word_091",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 91 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 92,
+    "name": "bovw_word_092",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 92 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 93,
+    "name": "bovw_word_093",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 93 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 94,
+    "name": "bovw_word_094",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 94 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 95,
+    "name": "bovw_word_095",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 95 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 96,
+    "name": "bovw_word_096",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 96 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 97,
+    "name": "bovw_word_097",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 97 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 98,
+    "name": "bovw_word_098",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 98 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  },
+  {
+    "index": 99,
+    "name": "bovw_word_099",
+    "method": "BoVW (SIFT + k-means)",
+    "computation": "L1-normalised frequency of visual word 99 among all SIFT descriptors of the image (K=100, nearest-centroid assignment)",
+    "preprocessing": "BGR->grayscale, resize to 224x224 (INTER_AREA), OpenCV SIFT, float32",
+    "resolution": "224x224"
+  }
+]
