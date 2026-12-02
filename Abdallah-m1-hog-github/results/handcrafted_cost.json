@@ -1,0 +1,27 @@
+{
+  "method": "Method_1_Handcrafted_All",
+  "total_images": 7349,
+  "components": {
+    "color_texture_ms_per_image": 3.008,
+    "hog_and_pooled_ms_per_image": 0.927
+  },
+  "total_ms_per_image": 3.935,
+  "total_sec": 28.921,
+  "dims": {
+    "colour": 90,
+    "lbp": 295,
+    "glcm": 40,
+    "hog": 4356,
+    "pooled_hog": 180
+  },
+  "total_features": 4961,
+  "handcrafted_memory_mb": {
+    "train": 55.714,
+    "val": 13.929,
+    "test": 69.435,
+    "total": 139.078
+  },
+  "resolution": "96x96",
+  "preprocessing": "resize_96x96",
+  "hardware": "Windows AMD64 (Intel64 Family 6 Model 141 Stepping 1, GenuineIntel)"
+}
