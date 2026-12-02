@@ -1,0 +1,40 @@
+{
+  "train": {
+    "total_time_s": 81.66506454499995,
+    "time_per_image_s": 0.027739492032948353,
+    "n_images": 2944,
+    "total_descriptors": 926278,
+    "mean_descriptors_per_image": 314.63247282608694,
+    "min_descriptors": 26,
+    "max_descriptors": 1617,
+    "images_with_zero_descriptors": 0,
+    "failed_images": []
+  },
+  "val": {
+    "total_time_s": 21.85886463099996,
+    "time_per_image_s": 0.029699544335597773,
+    "n_images": 736,
+    "total_descriptors": 226131,
+    "mean_descriptors_per_image": 307.2432065217391,
+    "min_descriptors": 32,
+    "max_descriptors": 1167,
+    "images_with_zero_descriptors": 0,
+    "failed_images": []
+  },
+  "test": {
+    "total_time_s": 109.48165784100001,
+    "time_per_image_s": 0.02983964509157809,
+    "n_images": 3669,
+    "total_descriptors": 1188184,
+    "mean_descriptors_per_image": 323.8440992095939,
+    "min_descriptors": 36,
+    "max_descriptors": 1355,
+    "images_with_zero_descriptors": 0,
+    "failed_images": []
+  },
+  "histogram_time_per_image_s": {
+    "train": 0.00039232342493201105,
+    "val": 0.00033841244429311246,
+    "test": 0.0004591225094031343
+  }
+}
