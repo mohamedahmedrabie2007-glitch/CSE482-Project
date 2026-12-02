@@ -1,0 +1,1611 @@
+﻿
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\report\hog_and_merge_notes.md ===
+
+# Milestone 1 â€” Family C (HOG & Pooled HOG) and Method 1 Final Merge
+
+## 1. Implementation Overview
+All gradient descriptors were implemented **from scratch** in [`src/hog_features.py`](../src/hog_features.py) using NumPy and allowed low-level primitives only (`cv2.cvtColor` for RGB-to-grayscale conversion, `cv2.filter2D` for 2D gradient convolution). Ready-made HOG functions such as `skimage.feature.hog` or `cv2.HOGDescriptor` are not used.
+
+To guarantee row-for-row alignment with the Colour, LBP, and GLCM matrices (`m1-color-texture`), extraction uses the exact same split CSVs (`splits/train.csv`, `splits/val.csv`, `splits/test.csv`), resolution (`96x96`), and preprocessing (`resize_96x96` with `cv2.INTER_AREA`).
+
+## 2. Parameter Justification
+- **Cell size (`8 أ— 8` pixels):** On `96 أ— 96` pet images, `8 أ— 8` cells produce a `12 أ— 12` spatial grid (`144` cells). Smaller cells (`4 أ— 4`) yield `24 أ— 24` cells and inflate the descriptor to `19,044` dimensions (excessive memory and distance-concentration issues for k-NN), whereas larger cells (`16 أ— 16`) produce only `6 أ— 6` cells and blur fine breed-discriminative edge details such as ear shapes, muzzle contours, and whisker/fur textures.
+- **Block size (`2 أ— 2` cells, stride 1 cell):** Overlapping `2 أ— 2` cell blocks (`11 أ— 11 = 121` blocks) provide local contrast normalisation across `16 أ— 16` pixel neighbourhoods while maintaining spatial continuity across cell boundaries via overlap. L2 normalisation with a small stabiliser ($\epsilon = 10^{-6}$) makes the descriptor invariant to uniform illumination changes and prevents division by zero on constant-intensity regions.
+- **Orientation bins (`9` unsigned bins, `0آ°â€“180آ°`, `20آ°` per bin):** Unsigned orientations capture edge structure regardless of foreground/background polarity (e.g., dark fur on light background vs. light fur on dark background). Bilinear soft binning between adjacent bins reduces quantisation aliasing near bin boundaries.
+- **Full HOG dimensionality:** `11 أ— 11 أ— (2 أ— 2 أ— 9) = 4,356` features (`Handcrafted_HOG`).
+- **Pooling method (`Pooled HOG`, `180` features):** Because `4,356` dimensions can suffer from the curse of dimensionality in Euclidean/cosine k-NN, `extract_pooled_hog` applies **spatial pyramid mean pooling** over the L2-normalised `11 أ— 11 أ— 36` block grid across 5 regions: `global` + `2 أ— 2` quadrants (`top_left`, `top_right`, `bottom_left`, `bottom_right`), mirroring the 5-region spatial layout used in `extract_lbp`. Averaging within each region yields `5 أ— 36 = 180` features (`Handcrafted_Pooled_HOG`), achieving a **24.2أ— dimensionality reduction** while preserving both overall edge orientation statistics and coarse spatial layout.
+
+## 3. Verification & Unit Tests
+Unit tests in [`Tests/test_hog.py`](../Tests/test_hog.py) and [`Tests/test_merge_handcrafted.py`](../Tests/test_merge_handcrafted.py) verify:
+1. **Constant-intensity safety:** Zero `NaN` or `Inf` values on constant `0`, `128`, and `255` RGB and grayscale images (all zeros output).
+2. **Directional edge response:** Non-zero response on synthetic vertical and horizontal step edges, with dominant orientation bins peaking at bin `0` (`0آ°`) and bin `4` (`90آ°`), respectively.
+3. **Dictionary alignment:** Exact length and schema match between `extract_hog` (`4,356`), `extract_pooled_hog` (`180`), and `features/dict_hog.json` (`4,536` entries).
+4. **End-to-end merge:** Exact horizontal stacking order (`colour`, `lbp`, `glcm`, `hog`, `pooled_hog`), sequential re-indexing `0..4960`, and cost aggregation.
+
+## 4. Visualisations & Extraction Cost (Table 1.5)
+- [`results/fig_hog_examples.png`](../results/fig_hog_examples.png): Resized `96 أ— 96` sample pet images (`Abyssinian`, `american_bulldog`, `american_pit_bull_terrier`) alongside gradient magnitudes and rendered HOG cell orientation glyphs (`8 أ— 8` cells, `9` orientation bins).
+- [`results/fig_hog_pooled_profiles.png`](../results/fig_hog_pooled_profiles.png): Regional (`Global`, `Top-Left`, `Top-Right`, `Bottom-Left`, `Bottom-Right`) orientation energy profiles produced by the `180`-d Pooled HOG descriptor across breeds.
+- **Measured Extraction Cost & Memory (all 7,349 images at `96 أ— 96`, `float32`):**
+  - **Colour + LBP + GLCM (teammate log, `results/cost_color_texture.json`):** `3.008 ms/image` (`22.106 s` total), `425` features (`90` colour + `295` LBP + `40` GLCM).
+  - **HOG + Pooled HOG (`results/hog_cost.json`):** `0.927 ms/image` (`6.815 s` total), `4,536` features (`4,356` HOG + `180` Pooled HOG). Memory across all splits: `122.117 MB` (HOG) + `5.046 MB` (Pooled HOG) = `127.163 MB`.
+  - **Combined Method 1 (`results/handcrafted_cost.json`):** `3.935 ms/image` (`28.921 s` total), `4,961` total features (`train`: `2944 أ— 4961` / `55.714 MB`, `val`: `736 أ— 4961` / `13.929 MB`, `test`: `3669 أ— 4961` / `69.435 MB`; total `139.078 MB`).
+  - **Hardware:** `Windows AMD64 (Intel64 Family 6 Model 141 Stepping 1, GenuineIntel)`.
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\src\color_texture.py ===
+
+import cv2
+import numpy as np
+
+
+def extract_colour(rgb, rgb_bins=16, hue_bins=18):
+    if rgb.dtype != np.uint8:
+        rgb = np.clip(rgb * 255, 0, 255).astype(np.uint8)
+
+    hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
+
+    channels = [
+        rgb[:, :, 0] / 255.0,
+        rgb[:, :, 1] / 255.0,
+        rgb[:, :, 2] / 255.0,
+        hsv[:, :, 0] / 180.0,
+        hsv[:, :, 1] / 255.0,
+        hsv[:, :, 2] / 255.0,
+    ]
+
+    stats = []
+    for ch in channels:
+        mean = np.mean(ch)
+        std = np.std(ch)
+        if std > 1e-8:
+            z = (ch - mean) / std
+            skew = np.mean(z ** 3)
+            kurt = np.mean(z ** 4) - 3.0
+        else:
+            skew = 0.0
+            kurt = 0.0
+        stats.extend([mean, std, skew, kurt])
+
+    hists = []
+    for c in range(3):
+        h, _ = np.histogram(rgb[:, :, c], bins=rgb_bins, range=(0, 256))
+        hists.append(h / (h.sum() + 1e-8))
+
+    h_hue, _ = np.histogram(hsv[:, :, 0], bins=hue_bins, range=(0, 180))
+    hists.append(h_hue / (h_hue.sum() + 1e-8))
+
+    return np.concatenate([stats] + hists).astype(np.float32)
+def make_uniform_lut():
+    lut = np.full(256, 58, dtype=np.int32)
+    bin_id = 0
+    for code in range(256):
+        bits = [(code >> i) & 1 for i in range(8)]
+        flips = 0
+        for i in range(8):
+            if bits[i] != bits[(i + 1) % 8]:
+                flips += 1
+        if flips <= 2:
+            lut[code] = bin_id
+            bin_id += 1
+    return lut
+
+
+UNIFORM_LUT = make_uniform_lut()
+def compute_lbp_image(gray):
+    """Creates a 2D map of Uniform LBP codes (values 0..58) for every pixel."""
+    if gray.ndim == 3:
+        gray = cv2.cvtColor(gray, cv2.COLOR_RGB2GRAY)
+
+    # Pad border by 1 pixel so edge pixels also have 8 neighbors
+    padded = np.pad(gray.astype(np.float32), 1, mode="edge")
+    center = padded[1:-1, 1:-1]
+    H, W = center.shape
+
+    # Clockwise neighbor shifts (dy, dx) and their binary weights
+    neighbors = [
+        (-1, -1, 1), (-1, 0, 2), (-1, 1, 4), (0, 1, 8),
+        (1, 1, 16), (1, 0, 32), (1, -1, 64), (0, -1, 128),
+    ]
+
+    code = np.zeros((H, W), dtype=np.uint8)
+    for dy, dx, weight in neighbors:
+        shifted = padded[1 + dy : 1 + dy + H, 1 + dx : 1 + dx + W]
+        is_brighter = (shifted >= center).astype(np.uint8)
+        code += is_brighter * weight
+
+    return UNIFORM_LUT[code]
+
+
+def extract_lbp(gray):
+    """Returns 295 texture features: 1 global + 4 grid histograms (5 x 59 = 295)."""
+    lbp_map = compute_lbp_image(gray)
+    H, W = lbp_map.shape
+    mid_y, mid_x = H // 2, W // 2
+
+    regions = [
+        lbp_map,                    # Whole image
+        lbp_map[:mid_y, :mid_x],    # Top-left
+        lbp_map[:mid_y, mid_x:],    # Top-right
+        lbp_map[mid_y:, :mid_x],    # Bottom-left
+        lbp_map[mid_y:, mid_x:],    # Bottom-right
+    ]
+
+    hists = []
+    for region in regions:
+        h = np.bincount(region.ravel(), minlength=59).astype(np.float32)
+        hists.append(h / (h.sum() + 1e-8))
+
+    return np.concatenate(hists)
+def extract_glcm(gray, levels=16):
+    """Returns 40 texture features: 2 distances x 4 angles x 5 stats."""
+    if gray.ndim == 3:
+        gray = cv2.cvtColor(gray, cv2.COLOR_RGB2GRAY)
+    if gray.dtype != np.uint8:
+        gray = np.clip(gray * 255, 0, 255).astype(np.uint8)
+
+    # Compress 256 shades of gray into 16 levels (0..15)
+    q = (gray // 16).astype(np.int32)
+    H, W = q.shape
+    i, j = np.indices((levels, levels))
+
+    directions = [(0, 1), (-1, 1), (-1, 0), (-1, -1)]  # 0, 45, 90, 135 degrees
+    feats = []
+
+    for dist in (1, 2):
+        for dy, dx in directions:
+            sy, sx = dist * dy, dist * dx
+            r0, r1 = max(0, -sy), min(H, H - sy)
+            c0, c1 = max(0, -sx), min(W, W - sx)
+
+            p1 = q[r0:r1, c0:c1].ravel()
+            p2 = q[r0 + sy : r1 + sy, c0 + sx : c1 + sx].ravel()
+
+            # Count how often each (p1, p2) gray pair occurs
+            pair_ids = p1 * levels + p2
+            glcm = np.bincount(pair_ids, minlength=levels * levels).reshape(levels, levels).astype(np.float64)
+            glcm = glcm + glcm.T  # Make symmetric
+            glcm = glcm / (glcm.sum() + 1e-12)
+
+            contrast = np.sum(glcm * (i - j) ** 2)
+            homogeneity = np.sum(glcm / (1.0 + (i - j) ** 2))
+            energy = np.sqrt(np.sum(glcm ** 2))
+
+            idx = np.arange(levels)
+            px = glcm.sum(axis=1)
+            py = glcm.sum(axis=0)
+            ux = np.sum(idx * px)
+            uy = np.sum(idx * py)
+            sx_std = np.sqrt(np.sum((idx - ux) ** 2 * px))
+            sy_std = np.sqrt(np.sum((idx - uy) ** 2 * py))
+
+            if sx_std * sy_std > 1e-8:
+                correlation = np.sum((i - ux) * (j - uy) * glcm) / (sx_std * sy_std)
+            else:
+                correlation = 0.0
+
+            nonzero = glcm[glcm > 0]
+            entropy = -np.sum(nonzero * np.log2(nonzero))
+
+            feats.extend([contrast, homogeneity, energy, correlation, entropy])
+
+    return np.array(feats, dtype=np.float32)
+
+def build_feature_dict(size=96, prep="resize_96x96"):
+    """Builds the JSON metadata describing each of the 425 columns."""
+    res = f"{size}x{size}"
+    items = []
+
+    def add(name, method, desc):
+        items.append({
+            "index": len(items),
+            "name": name,
+            "method": method,
+            "how_computed": desc,
+            "preprocessing": prep,
+            "resolution": res,
+        })
+
+    for ch in ("R", "G", "B", "H", "S", "V"):
+        for stat in ("mean", "std", "skew", "kurt"):
+            add(f"color_{ch}_{stat}", "Handcrafted_Colour", f"{stat} of {ch} channel")
+    for ch in ("R", "G", "B"):
+        for b in range(16):
+            add(f"color_{ch}_bin{b}", "Handcrafted_Colour", f"16-bin normalized {ch} histogram")
+    for b in range(18):
+        add(f"color_H_bin{b}", "Handcrafted_Colour", "18-bin normalized Hue histogram")
+
+    for region in ("global", "top_left", "top_right", "bottom_left", "bottom_right"):
+        for b in range(59):
+            add(f"lbp_{region}_bin{b}", "Handcrafted_LBP", f"Uniform LBP (P=8, R=1) on {region}")
+
+    for dist in (1, 2):
+        for ang in (0, 45, 90, 135):
+            for stat in ("contrast", "homogeneity", "energy", "correlation", "entropy"):
+                add(f"glcm_d{dist}_a{ang}_{stat}", "Handcrafted_GLCM", f"16-level GLCM {stat}, d={dist}, angle={ang}")
+
+    return items
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\src\data_split.py ===
+
+import csv
+import random
+from collections import defaultdict
+from pathlib import Path
+
+SEED = 42
+VAL_RATIO = 0.2
+
+DATA_DIR = Path("data")
+ANNOTATIONS_DIR = DATA_DIR / "annotations"
+IMAGES_DIR = DATA_DIR / "images"
+SPLITS_DIR = Path("splits")
+
+
+def parse_annotation_file(filepath: Path):
+    """Parse Oxford-IIIT Pet trainval.txt or test.txt."""
+    records = []
+    with filepath.open("r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            parts = line.split()
+            image_id = parts[0]
+            class_id = int(parts[1])       # 1..37 in dataset
+            label = class_id - 1           # 0..36 for ML/PyTorch
+            breed = "_".join(image_id.split("_")[:-1])
+            image_path = f"data/images/{image_id}.jpg"
+
+            if not (IMAGES_DIR / f"{image_id}.jpg").exists():
+                raise FileNotFoundError(f"Missing image: {image_path}")
+
+            records.append({
+                "image_id": image_id,
+                "image_path": image_path,
+                "label": label,
+                "breed": breed,
+            })
+    return records
+
+
+def stratified_split(records, val_ratio=0.2, seed=42):
+    """Split records into train and val, stratified by label."""
+    rng = random.Random(seed)
+    by_label = defaultdict(list)
+    for r in records:
+        by_label[r["label"]].append(r)
+
+    train_records, val_records = [], []
+    for label in sorted(by_label.keys()):
+        group = by_label[label]
+        rng.shuffle(group)
+        n_val = max(1, round(len(group) * val_ratio))
+        val_records.extend(group[:n_val])
+        train_records.extend(group[n_val:])
+
+    return train_records, val_records
+
+
+def save_csv(records, filepath: Path):
+    filepath.parent.mkdir(parents=True, exist_ok=True)
+    with filepath.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=["image_id", "image_path", "label", "breed"])
+        writer.writeheader()
+        writer.writerows(records)
+
+
+def main():
+    trainval_records = parse_annotation_file(ANNOTATIONS_DIR / "trainval.txt")
+    test_records = parse_annotation_file(ANNOTATIONS_DIR / "test.txt")
+
+    train_records, val_records = stratified_split(
+        trainval_records, val_ratio=VAL_RATIO, seed=SEED
+    )
+
+    save_csv(train_records, SPLITS_DIR / "train.csv")
+    save_csv(val_records, SPLITS_DIR / "val.csv")
+    save_csv(test_records, SPLITS_DIR / "test.csv")
+
+    print(f"Saved splits to '{SPLITS_DIR}/' (seed={SEED}):")
+    print(f"  TRAIN: {len(train_records)} images")
+    print(f"  VAL:   {len(val_records)} images")
+    print(f"  TEST:  {len(test_records)} images")
+    print(f"  TOTAL: {len(train_records) + len(val_records) + len(test_records)} images")
+
+
+if __name__ == "__main__":
+    main()
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\src\hog_features.py ===
+
+import cv2
+import numpy as np
+
+
+DEFAULT_CELL_SIZE = 8
+DEFAULT_BLOCK_SIZE = 2
+DEFAULT_BINS = 9
+POOLED_REGIONS = ("global", "top_left", "top_right", "bottom_left", "bottom_right")
+
+
+def _to_gray_float32(img: np.ndarray) -> np.ndarray:
+    """Convert an RGB or grayscale image to float32 grayscale in [0, 1]."""
+    arr = np.asarray(img)
+    if arr.dtype == np.uint8:
+        if arr.ndim == 3:
+            gray = cv2.cvtColor(arr, cv2.COLOR_RGB2GRAY)
+        else:
+            gray = arr
+        return gray.astype(np.float32) / 255.0
+
+    arr_f = arr.astype(np.float32)
+    if arr_f.ndim == 3:
+        arr_f = cv2.cvtColor(arr_f, cv2.COLOR_RGB2GRAY)
+    if arr_f.size > 0 and np.max(arr_f) > 1.5:
+        arr_f = arr_f / 255.0
+    return arr_f
+
+
+def compute_gradients(gray: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """Compute central-difference gradients via 2D convolution and return (magnitude, unsigned_angle_deg)."""
+    kx = np.array([[-1.0, 0.0, 1.0]], dtype=np.float32)
+    ky = np.array([[-1.0], [0.0], [1.0]], dtype=np.float32)
+
+    gx = cv2.filter2D(gray, ddepth=cv2.CV_32F, kernel=kx, borderType=cv2.BORDER_REPLICATE)
+    gy = cv2.filter2D(gray, ddepth=cv2.CV_32F, kernel=ky, borderType=cv2.BORDER_REPLICATE)
+
+    mag = np.hypot(gx, gy).astype(np.float32)
+    angle = (np.rad2deg(np.arctan2(gy, gx)) % 180.0).astype(np.float32)
+    return mag, angle
+
+
+def compute_cell_histograms(
+    mag: np.ndarray,
+    angle: np.ndarray,
+    cell_size: int = DEFAULT_CELL_SIZE,
+    bins: int = DEFAULT_BINS,
+) -> np.ndarray:
+    """Accumulate gradient magnitudes into orientation histograms per cell using linear bin interpolation."""
+    h, w = mag.shape
+    n_cells_y = h // cell_size
+    n_cells_x = w // cell_size
+    if n_cells_y < 1 or n_cells_x < 1:
+        raise ValueError(f"Image shape {(h, w)} is smaller than cell_size={cell_size}.")
+
+    mag_crop = mag[: n_cells_y * cell_size, : n_cells_x * cell_size]
+    ang_crop = angle[: n_cells_y * cell_size, : n_cells_x * cell_size]
+
+    bin_width = 180.0 / bins
+    bin_float = ang_crop / bin_width
+    b0 = np.floor(bin_float).astype(np.int32) % bins
+    b1 = (b0 + 1) % bins
+    w1 = (bin_float - np.floor(bin_float)).astype(np.float32)
+    w0 = 1.0 - w1
+
+    # Group pixels into (n_cells_y * n_cells_x, cell_size * cell_size)
+    def _to_cells(arr: np.ndarray) -> np.ndarray:
+        return (
+            arr.reshape(n_cells_y, cell_size, n_cells_x, cell_size)
+            .transpose(0, 2, 1, 3)
+            .reshape(n_cells_y * n_cells_x, cell_size * cell_size)
+        )
+
+    mag_c = _to_cells(mag_crop)
+    b0_c = _to_cells(b0)
+    b1_c = _to_cells(b1)
+    contrib0 = mag_c * _to_cells(w0)
+    contrib1 = mag_c * _to_cells(w1)
+
+    cell_hists = np.zeros((n_cells_y * n_cells_x, bins), dtype=np.float32)
+    for b in range(bins):
+        cell_hists[:, b] = np.sum(
+            np.where(b0_c == b, contrib0, 0.0) + np.where(b1_c == b, contrib1, 0.0),
+            axis=1,
+        )
+
+    return cell_hists.reshape(n_cells_y, n_cells_x, bins)
+
+
+def compute_hog_blocks(
+    img: np.ndarray,
+    cell_size: int = DEFAULT_CELL_SIZE,
+    block_size: int = DEFAULT_BLOCK_SIZE,
+    bins: int = DEFAULT_BINS,
+    eps: float = 1e-6,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Compute L2-normalised overlapping HOG block tensor and raw cell orientation histograms."""
+    gray = _to_gray_float32(img)
+    mag, angle = compute_gradients(gray)
+    cell_hists = compute_cell_histograms(mag, angle, cell_size=cell_size, bins=bins)
+
+    n_cells_y, n_cells_x, _ = cell_hists.shape
+    n_blocks_y = n_cells_y - block_size + 1
+    n_blocks_x = n_cells_x - block_size + 1
+    if n_blocks_y < 1 or n_blocks_x < 1:
+        raise ValueError(
+            f"Cell grid {(n_cells_y, n_cells_x)} is smaller than block_size={block_size}."
+        )
+
+    block_dim = block_size * block_size * bins
+    blocks = np.empty((n_blocks_y, n_blocks_x, block_dim), dtype=np.float32)
+    for by in range(n_blocks_y):
+        for bx in range(n_blocks_x):
+            blocks[by, bx] = cell_hists[by : by + block_size, bx : bx + block_size, :].ravel()
+
+    norms = np.sqrt(np.sum(blocks ** 2, axis=-1, keepdims=True) + eps ** 2)
+    blocks_norm = (blocks / norms).astype(np.float32)
+    return blocks_norm, cell_hists
+
+
+def _pool_blocks(blocks_norm: np.ndarray) -> np.ndarray:
+    """Mean-pool L2-normalised HOG blocks over global + 2x2 spatial quadrants."""
+    h_b, w_b, _ = blocks_norm.shape
+    mid_y = max(1, h_b // 2)
+    mid_x = max(1, w_b // 2)
+
+    regions = [
+        blocks_norm,
+        blocks_norm[:mid_y, :mid_x],
+        blocks_norm[:mid_y, mid_x:],
+        blocks_norm[mid_y:, :mid_x],
+        blocks_norm[mid_y:, mid_x:],
+    ]
+    pooled = [np.mean(r, axis=(0, 1)) for r in regions]
+    return np.concatenate(pooled).astype(np.float32)
+
+
+def extract_hog_pair(
+    img: np.ndarray,
+    cell_size: int = DEFAULT_CELL_SIZE,
+    block_size: int = DEFAULT_BLOCK_SIZE,
+    bins: int = DEFAULT_BINS,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Return both (hog, pooled_hog) 1D float32 vectors from a single gradient pass."""
+    blocks_norm, _ = compute_hog_blocks(
+        img, cell_size=cell_size, block_size=block_size, bins=bins
+    )
+    hog_vec = blocks_norm.ravel().astype(np.float32)
+    pooled_vec = _pool_blocks(blocks_norm)
+    return hog_vec, pooled_vec
+
+
+def extract_hog(
+    img: np.ndarray,
+    cell_size: int = DEFAULT_CELL_SIZE,
+    block_size: int = DEFAULT_BLOCK_SIZE,
+    bins: int = DEFAULT_BINS,
+) -> np.ndarray:
+    """Extract L2-normalised HOG feature vector as a flat 1D float32 array."""
+    blocks_norm, _ = compute_hog_blocks(
+        img, cell_size=cell_size, block_size=block_size, bins=bins
+    )
+    return blocks_norm.ravel().astype(np.float32)
+
+
+def extract_pooled_hog(
+    img: np.ndarray,
+    cell_size: int = DEFAULT_CELL_SIZE,
+    block_size: int = DEFAULT_BLOCK_SIZE,
+    bins: int = DEFAULT_BINS,
+) -> np.ndarray:
+    """Extract spatial-pyramid mean-pooled HOG feature vector as a flat 1D float32 array."""
+    blocks_norm, _ = compute_hog_blocks(
+        img, cell_size=cell_size, block_size=block_size, bins=bins
+    )
+    return _pool_blocks(blocks_norm)
+
+
+def build_hog_feature_dict(
+    size: int = 96,
+    prep: str = "resize_96x96",
+    cell_size: int = DEFAULT_CELL_SIZE,
+    block_size: int = DEFAULT_BLOCK_SIZE,
+    bins: int = DEFAULT_BINS,
+) -> list[dict]:
+    """Build JSON metadata entries for every HOG and Pooled HOG column."""
+    n_cells = size // cell_size
+    n_blocks = n_cells - block_size + 1
+    block_dim = block_size * block_size * bins
+    hog_dim = n_blocks * n_blocks * block_dim
+    pooled_dim = len(POOLED_REGIONS) * block_dim
+    res = f"{size}x{size}"
+
+    items = []
+    hog_desc = f"L2-norm HOG (cell={cell_size}, block={block_size}, bins={bins})"
+    for i in range(hog_dim):
+        items.append({
+            "index": len(items),
+            "name": f"hog_{i}",
+            "method": "Handcrafted_HOG",
+            "how_computed": hog_desc,
+            "preprocessing": prep,
+            "resolution": res,
+        })
+
+    pooled_desc = (
+        f"Spatial pyramid mean-pooled L2-norm HOG (global+2x2, "
+        f"cell={cell_size}, block={block_size}, bins={bins})"
+    )
+    for i in range(pooled_dim):
+        items.append({
+            "index": len(items),
+            "name": f"pooled_hog_{i}",
+            "method": "Handcrafted_Pooled_HOG",
+            "how_computed": pooled_desc,
+            "preprocessing": prep,
+            "resolution": res,
+        })
+
+    return items
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\src\merge_handcrafted.py ===
+
+import json
+import os
+
+import numpy as np
+
+
+FAMILIES = ("colour", "lbp", "glcm", "hog", "pooled_hog")
+SPLITS = ("train", "val", "test")
+
+
+def merge_feature_matrices() -> dict:
+    """Stack colour, lbp, glcm, hog, and pooled_hog matrices in exact order per split."""
+    split_shapes = {}
+    memory_mb = {}
+
+    for split in SPLITS:
+        arrays = []
+        family_dims = {}
+        n_rows = None
+
+        for family in FAMILIES:
+            path = f"features/{split}_{family}.npy"
+            if not os.path.exists(path):
+                raise FileNotFoundError(
+                    f"Missing feature matrix '{path}'. Run both extraction scripts first."
+                )
+            arr = np.load(path)
+            if arr.ndim != 2:
+                raise ValueError(f"Expected 2D array in '{path}', got shape {arr.shape}.")
+            if n_rows is None:
+                n_rows = arr.shape[0]
+            elif arr.shape[0] != n_rows:
+                raise ValueError(
+                    f"Row mismatch in '{path}': expected {n_rows}, got {arr.shape[0]}."
+                )
+            if not np.isfinite(arr).all():
+                raise ValueError(f"Non-finite values found in '{path}'.")
+
+            arr_f32 = arr.astype(np.float32, copy=False)
+            arrays.append(arr_f32)
+            family_dims[family] = int(arr_f32.shape[1])
+
+        labels_path = f"features/{split}_labels.npy"
+        if os.path.exists(labels_path):
+            labels = np.load(labels_path)
+            if labels.shape[0] != n_rows:
+                raise ValueError(
+                    f"Label count mismatch in '{labels_path}': {labels.shape[0]} vs {n_rows}."
+                )
+
+        merged = np.hstack(arrays).astype(np.float32, copy=False)
+        out_path = f"features/{split}_handcrafted.npy"
+        np.save(out_path, merged)
+
+        split_shapes[split] = {
+            "rows": int(merged.shape[0]),
+            "cols": int(merged.shape[1]),
+            "family_dims": family_dims,
+        }
+        memory_mb[split] = round(merged.nbytes / (1024 * 1024), 3)
+        print(f"Saved {out_path}: shape={merged.shape}, dtype={merged.dtype} ({memory_mb[split]} MB)")
+
+    return {"splits": split_shapes, "memory_mb": memory_mb}
+
+
+def merge_feature_dictionary(expected_cols: int) -> int:
+    """Concatenate dict_color_texture.json + dict_hog.json and re-number index 0..N-1."""
+    ct_path = "features/dict_color_texture.json"
+    hog_path = "features/dict_hog.json"
+
+    for p in (ct_path, hog_path):
+        if not os.path.exists(p):
+            raise FileNotFoundError(f"Missing feature dictionary '{p}'.")
+
+    with open(ct_path, "r", encoding="utf-8") as f:
+        dict_ct = json.load(f)
+    with open(hog_path, "r", encoding="utf-8") as f:
+        dict_hog = json.load(f)
+
+    merged = []
+    for entry in dict_ct + dict_hog:
+        updated = dict(entry)
+        updated["index"] = len(merged)
+        merged.append(updated)
+
+    if len(merged) != expected_cols:
+        raise ValueError(
+            f"Merged dictionary length ({len(merged)}) != handcrafted matrix cols ({expected_cols})."
+        )
+
+    out_path = "features/handcrafted_feature_dictionary.json"
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(merged, f, indent=2)
+    print(f"Saved {out_path}: {len(merged)} feature entries")
+    return len(merged)
+
+
+def merge_cost_logs(matrix_info: dict) -> dict:
+    """Combine color_texture and hog extraction costs for Table 1.5 reporting."""
+    ct_cost_path = "results/cost_color_texture.json"
+    hog_cost_path = "results/hog_cost.json"
+
+    for p in (ct_cost_path, hog_cost_path):
+        if not os.path.exists(p):
+            raise FileNotFoundError(f"Missing cost log '{p}'.")
+
+    with open(ct_cost_path, "r", encoding="utf-8") as f:
+        ct_cost = json.load(f)
+    with open(hog_cost_path, "r", encoding="utf-8") as f:
+        hog_cost = json.load(f)
+
+    total_ms_per_img = round(ct_cost["ms_per_image"] + hog_cost["ms_per_image"], 3)
+    total_sec = round(ct_cost["total_sec"] + hog_cost["total_sec"], 3)
+
+    dims = {}
+    dims.update(ct_cost["dims"])
+    dims.update(hog_cost["dims"])
+
+    combined_cost = {
+        "method": "Method_1_Handcrafted_All",
+        "total_images": ct_cost.get("total_images", hog_cost.get("total_images")),
+        "components": {
+            "color_texture_ms_per_image": ct_cost["ms_per_image"],
+            "hog_and_pooled_ms_per_image": hog_cost["ms_per_image"],
+        },
+        "total_ms_per_image": total_ms_per_img,
+        "total_sec": total_sec,
+        "dims": dims,
+        "total_features": sum(dims.values()),
+        "handcrafted_memory_mb": {
+            **matrix_info["memory_mb"],
+            "total": round(sum(matrix_info["memory_mb"].values()), 3),
+        },
+        "resolution": hog_cost["resolution"],
+        "preprocessing": hog_cost["preprocessing"],
+        "hardware": hog_cost.get("hardware", "unknown"),
+    }
+
+    out_path = "results/handcrafted_cost.json"
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(combined_cost, f, indent=2)
+    print(f"Saved {out_path}: total_ms_per_image={total_ms_per_img} ms")
+    return combined_cost
+
+
+def main():
+    matrix_info = merge_feature_matrices()
+    expected_cols = matrix_info["splits"]["train"]["cols"]
+    merge_feature_dictionary(expected_cols)
+    merge_cost_logs(matrix_info)
+    print("Method 1 Handcrafted merge completed successfully!")
+
+
+if __name__ == "__main__":
+    main()
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\src\plot_hog.py ===
+
+import csv
+import os
+
+import cv2
+import matplotlib.pyplot as plt
+import numpy as np
+
+from hog_features import (
+    DEFAULT_BINS,
+    DEFAULT_BLOCK_SIZE,
+    DEFAULT_CELL_SIZE,
+    _to_gray_float32,
+    compute_gradients,
+    compute_hog_blocks,
+    extract_hog_pair,
+)
+
+
+def render_hog_glyphs(
+    cell_hists: np.ndarray,
+    cell_size: int = DEFAULT_CELL_SIZE,
+    bins: int = DEFAULT_BINS,
+) -> np.ndarray:
+    """Render HOG cell orientation histograms as line segments perpendicular to gradient direction."""
+    n_cells_y, n_cells_x, _ = cell_hists.shape
+    canvas = np.zeros((n_cells_y * cell_size, n_cells_x * cell_size), dtype=np.float32)
+
+    max_val = float(np.max(cell_hists))
+    if max_val <= 1e-12:
+        return canvas
+
+    half = cell_size / 2.0
+    radius = half * 0.9
+    bin_width = np.pi / bins
+
+    for cy in range(n_cells_y):
+        center_y = cy * cell_size + half
+        for cx in range(n_cells_x):
+            center_x = cx * cell_size + half
+            hist = cell_hists[cy, cx] / max_val
+            for b in range(bins):
+                weight = float(hist[b])
+                if weight <= 0.02:
+                    continue
+                # Rotate gradient angle by 90 deg so segments trace visual edges
+                theta = (b + 0.5) * bin_width + np.pi / 2.0
+                dx = np.cos(theta) * radius * weight
+                dy = np.sin(theta) * radius * weight
+
+                x1 = int(round(center_x - dx))
+                y1 = int(round(center_y - dy))
+                x2 = int(round(center_x + dx))
+                y2 = int(round(center_y + dy))
+                cv2.line(canvas, (x1, y1), (x2, y2), color=weight, thickness=1, lineType=cv2.LINE_AA)
+
+    return canvas
+
+
+def main(size: int = 96):
+    os.makedirs("results", exist_ok=True)
+
+    samples = {}
+    with open("splits/train.csv", "r", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            breed = row["breed"]
+            if breed not in samples and os.path.exists(row["image_path"]):
+                samples[breed] = row["image_path"]
+            if len(samples) == 3:
+                break
+
+    if not samples:
+        raise FileNotFoundError("No images found in data/images/.")
+
+    # Figure 1: Original image, gradient magnitude, and HOG orientation glyphs
+    fig, axes = plt.subplots(len(samples), 3, figsize=(11, 9))
+    for row_idx, (breed, img_path) in enumerate(samples.items()):
+        rgb = cv2.cvtColor(cv2.imread(img_path), cv2.COLOR_BGR2RGB)
+        rgb = cv2.resize(rgb, (size, size), interpolation=cv2.INTER_AREA)
+        gray_f = _to_gray_float32(rgb)
+        mag, _ = compute_gradients(gray_f)
+        _, cell_hists = compute_hog_blocks(
+            rgb, cell_size=DEFAULT_CELL_SIZE, block_size=DEFAULT_BLOCK_SIZE, bins=DEFAULT_BINS
+        )
+        hog_vis = render_hog_glyphs(cell_hists, cell_size=DEFAULT_CELL_SIZE, bins=DEFAULT_BINS)
+
+        axes[row_idx, 0].imshow(rgb)
+        axes[row_idx, 0].set_title(f"{breed} ({size}x{size})")
+        axes[row_idx, 0].axis("off")
+
+        axes[row_idx, 1].imshow(mag, cmap="inferno")
+        axes[row_idx, 1].set_title("Gradient Magnitude")
+        axes[row_idx, 1].axis("off")
+
+        axes[row_idx, 2].imshow(hog_vis, cmap="gray")
+        axes[row_idx, 2].set_title("HOG Orientations (8x8 cells, 9 bins)")
+        axes[row_idx, 2].axis("off")
+
+    plt.tight_layout()
+    plt.savefig("results/fig_hog_examples.png", dpi=200)
+    plt.close()
+
+    # Figure 2: Pooled HOG regional orientation profiles across breeds
+    region_names = ("Global", "Top-Left", "Top-Right", "Bottom-Left", "Bottom-Right")
+    fig, axes = plt.subplots(len(samples), 2, figsize=(11, 8))
+    angles = [f"{b * 20}آ°" for b in range(DEFAULT_BINS)]
+
+    for row_idx, (breed, img_path) in enumerate(samples.items()):
+        rgb = cv2.cvtColor(cv2.imread(img_path), cv2.COLOR_BGR2RGB)
+        rgb = cv2.resize(rgb, (size, size), interpolation=cv2.INTER_AREA)
+        _, pooled = extract_hog_pair(rgb)
+
+        # Reshape (5 regions, 4 cells/block, 9 bins) and average across the 4 block cells
+        pooled_reshaped = pooled.reshape(5, 4, DEFAULT_BINS).mean(axis=1)
+
+        axes[row_idx, 0].imshow(rgb)
+        axes[row_idx, 0].set_title(breed)
+        axes[row_idx, 0].axis("off")
+
+        im = axes[row_idx, 1].imshow(pooled_reshaped, cmap="viridis", aspect="auto")
+        axes[row_idx, 1].set_yticks(range(5))
+        axes[row_idx, 1].set_yticklabels(region_names)
+        axes[row_idx, 1].set_xticks(range(DEFAULT_BINS))
+        axes[row_idx, 1].set_xticklabels(angles)
+        axes[row_idx, 1].set_title("Pooled HOG Orientation Profile (180-d)")
+        fig.colorbar(im, ax=axes[row_idx, 1], fraction=0.03, pad=0.04)
+
+    plt.tight_layout()
+    plt.savefig("results/fig_hog_pooled_profiles.png", dpi=200)
+    plt.close()
+    print("Saved HOG visualisations to results/")
+
+
+if __name__ == "__main__":
+    main()
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\src\plot_my_part.py ===
+
+import csv
+import os
+import cv2
+import matplotlib.pyplot as plt
+from color_texture import extract_colour, extract_lbp, extract_glcm, compute_lbp_image
+
+
+def main(size=96):
+    os.makedirs("results", exist_ok=True)
+
+    # Pick 3 different breeds from splits/train.csv
+    samples = {}
+    with open("splits/train.csv", "r", encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            breed = row["breed"]
+            if breed not in samples and os.path.exists(row["image_path"]):
+                samples[breed] = row["image_path"]
+            if len(samples) == 3:
+                break
+
+    if not samples:
+        raise FileNotFoundError("No images found in data/images/.")
+
+    # Figure 1: Colour & LBP histograms + GLCM stats for 3 breeds
+    fig, axes = plt.subplots(len(samples), 4, figsize=(14, 9))
+    glcm_names = ["Contrast", "Homog.", "Energy", "Corr.", "Entropy"]
+
+    for row_idx, (breed, img_path) in enumerate(samples.items()):
+        rgb = cv2.cvtColor(cv2.imread(img_path), cv2.COLOR_BGR2RGB)
+        rgb = cv2.resize(rgb, (size, size), interpolation=cv2.INTER_AREA)
+        gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+
+        c_vec = extract_colour(rgb)
+        l_vec = extract_lbp(gray)
+        g_vec = extract_glcm(gray)[:5]  # distance=1, angle=0 deg
+
+        axes[row_idx, 0].imshow(rgb)
+        axes[row_idx, 0].set_title(breed)
+        axes[row_idx, 0].axis("off")
+
+        axes[row_idx, 1].bar(range(18), c_vec[-18:], color="orange")
+        axes[row_idx, 1].set_title("Hue Histogram (18 bins)")
+
+        axes[row_idx, 2].bar(range(59), l_vec[:59], color="steelblue")
+        axes[row_idx, 2].set_title("Global Uniform LBP (59 bins)")
+
+        axes[row_idx, 3].bar(glcm_names, g_vec, color="seagreen")
+        axes[row_idx, 3].set_title("GLCM Stats (d=1, 0 deg)")
+        axes[row_idx, 3].tick_params(axis="x", rotation=25)
+
+    plt.tight_layout()
+    plt.savefig("results/fig_color_lbp_glcm_breeds.png", dpi=200)
+    plt.close()
+    # Figure 2: Example images + their Uniform LBP maps
+    fig, axes = plt.subplots(2, len(samples), figsize=(10, 6))
+    for col_idx, (breed, img_path) in enumerate(samples.items()):
+        rgb = cv2.cvtColor(cv2.imread(img_path), cv2.COLOR_BGR2RGB)
+        rgb = cv2.resize(rgb, (size, size), interpolation=cv2.INTER_AREA)
+        lbp_map = compute_lbp_image(rgb)
+
+        axes[0, col_idx].imshow(rgb)
+        axes[0, col_idx].set_title(breed)
+        axes[0, col_idx].axis("off")
+
+        axes[1, col_idx].imshow(lbp_map, cmap="gray")
+        axes[1, col_idx].set_title("Uniform LBP Map")
+        axes[1, col_idx].axis("off")
+
+    plt.tight_layout()
+    plt.savefig("results/fig_lbp_examples.png", dpi=200)
+    plt.close()
+    print("Saved plots to results/")
+
+
+if __name__ == "__main__":
+    main()
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\src\preprocessing.py ===
+
+import numpy as np
+import cv2
+import matplotlib.pyplot as plt
+
+img = cv2.imread("data/images/Abyssinian_128.jpg")
+img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+print(img.shape, img.dtype)
+
+
+def mean_filter(img, k=3):
+    H, W = img.shape[:2]
+    pad = k // 2
+    img_pad = np.pad(img, ((pad, pad), (pad, pad), (0, 0)), mode="reflect").astype(np.float32)
+    output = np.zeros_like(img, dtype=np.float32)
+    for y in range(H):
+        for x in range(W):
+            window = img_pad[y:y + k, x:x + k]
+            output[y, x] = np.mean(window, axis=(0, 1))
+    return np.clip(output, 0, 255).astype(np.uint8)
+  
+def median_filter(img, k=3):
+    H, W = img.shape[:2]
+    pad = k // 2
+    img_pad = np.pad(img, ((pad, pad), (pad, pad), (0, 0)), mode="reflect").astype(np.float32)
+    output = np.zeros_like(img, dtype=np.float32)
+    for y in range(H):
+        for x in range(W):
+            window = img_pad[y:y + k, x:x + k]
+            output[y, x] = np.median(window, axis=(0, 1))
+    return np.clip(output, 0, 255).astype(np.uint8)
+
+def gaussian_filter(img, k=3, sigma=1.0):
+    H, W = img.shape[:2]
+    pad = k // 2
+    img_pad = np.pad(img, ((pad, pad), (pad, pad), (0, 0)), mode="reflect").astype(np.float32)
+    output = np.zeros_like(img, dtype=np.float32)
+
+    # Create Gaussian kernel
+    ax = np.arange(-pad, pad + 1)
+    xx, yy = np.meshgrid(ax, ax)
+    kernel = np.exp(-(xx**2 + yy**2) / (2 * sigma**2))
+    kernel /= np.sum(kernel)
+
+    for y in range(H):
+        for x in range(W):
+            window = img_pad[y:y + k, x:x + k]
+            output[y, x] = np.sum(window * kernel[:, :, np.newaxis], axis=(0, 1))
+    return np.clip(output, 0, 255).astype(np.uint8)
+
+def contrast_stretching(img, s_min = 0, s_max = 255):
+    r = img.astype(np.float32)
+    r_min = np.min(img)
+    r_max = np.max(img)
+    if r_min == r_max:
+        return img
+    s = s_min + ((r - r_min)/(r_max - r_min)) * (s_max - s_min)
+    return np.clip(s, 0, 255).astype(np.uint8)
+
+def gamma_correction(img, gamma=1.0, s_min = 0, s_max = 255):
+    r = img.astype(np.float32)
+    r_min = np.min(img)
+    r_max = np.max(img)
+    if r_min == r_max:
+        return img
+    s = s_min + ((r**gamma - r_min**gamma)/(r_max**gamma - r_min**gamma)) * (s_max - s_min)
+    return np.clip(s, 0, 255).astype(np.uint8)
+
+def histogram_equalization(img):
+    # Convert RGB to YCrCb so we only equalize the brightness (Y) channel
+    ycrcb = cv2.cvtColor(img, cv2.COLOR_RGB2YCrCb)
+    Y = ycrcb[:, :, 0]
+
+    # 1. Count occurrences of each intensity 0..255
+    hist = np.bincount(Y.flatten(), minlength=256)
+
+    # 2. Compute PDF (probabilities) and 3. CDF (running sum)
+    pdf = hist / Y.size
+    cdf = np.cumsum(pdf)
+
+    # 4. Build the 0..255 lookup table and map the Y channel
+    lut = np.round(cdf * 255).astype(np.uint8)
+    ycrcb[:, :, 0] = lut[Y]
+
+    # Convert back to RGB
+    return cv2.cvtColor(ycrcb, cv2.COLOR_YCrCb2RGB)
+
+def normalize_image(img, color_space="gray", method="minmax"):
+    # 1. Convert to the requested color space and pick the intensity channel
+    if color_space == "gray":
+        if img.ndim == 3:
+            target = cv2.cvtColor(img, cv2.COLOR_RGB2GRAY).astype(np.float32)
+        else:
+            target = img.astype(np.float32)
+    elif color_space == "hsv":
+        hsv = cv2.cvtColor(img, cv2.COLOR_RGB2HSV).astype(np.float32)
+        target = hsv[:, :, 2]  # V (Value/brightness) channel
+    else:
+        raise ValueError("color_space must be 'gray' or 'hsv'")
+
+    # 2. Normalize the target intensity channel
+    if method == "minmax":
+        min_val = np.min(target)
+        max_val = np.max(target)
+        if max_val == min_val:
+            norm_target = np.zeros_like(target)
+        else:
+            norm_target = (target - min_val) / (max_val - min_val)
+    elif method == "zscore":
+        mean = np.mean(target)
+        std = np.std(target)
+        if std == 0:
+            norm_target = np.zeros_like(target)
+        else:
+            norm_target = (target - mean) / std
+    else:
+        raise ValueError("method must be 'minmax' or 'zscore'")
+
+    # 3. Return the normalized grayscale image or the HSV image with updated V
+    if color_space == "hsv":
+        hsv[:, :, 2] = norm_target
+        return hsv
+    return norm_target
+
+def resize_image(img, target_size=(128, 128)):
+    new_h, new_w = target_size
+    H, W = img.shape[:2]
+    img_float = img.astype(np.float32)
+
+    # 1. Map destination pixel centers back to source coordinates
+    y_src = np.clip((np.arange(new_h) + 0.5) * (H / new_h) - 0.5, 0, H - 1)
+    x_src = np.clip((np.arange(new_w) + 0.5) * (W / new_w) - 0.5, 0, W - 1)
+
+    # 2. Find the 4 surrounding integer pixel indices
+    y0 = np.floor(y_src).astype(np.int32)
+    x0 = np.floor(x_src).astype(np.int32)
+    y1 = np.minimum(y0 + 1, H - 1)
+    x1 = np.minimum(x0 + 1, W - 1)
+
+    # 3. Compute fractional interpolation weights
+    wy = (y_src - y0)[:, np.newaxis]
+    wx = (x_src - x0)[np.newaxis, :]
+    if img.ndim == 3:
+        wy = wy[:, :, np.newaxis]
+        wx = wx[:, :, np.newaxis]
+
+    # 4. Build 2D index grids and perform bilinear interpolation
+    yy0, xx0 = np.meshgrid(y0, x0, indexing="ij")
+    yy1, xx1 = np.meshgrid(y1, x1, indexing="ij")
+
+    top = img_float[yy0, xx0] * (1.0 - wx) + img_float[yy0, xx1] * wx
+    bottom = img_float[yy1, xx0] * (1.0 - wx) + img_float[yy1, xx1] * wx
+    resized = top * (1.0 - wy) + bottom * wy
+
+    if img.dtype == np.uint8:
+        return np.clip(np.round(resized), 0, 255).astype(np.uint8)
+    return resized.astype(np.float32)
+
+if __name__ == "__main__":
+    img = cv2.imread("data/images/Abyssinian_128.jpg")
+    img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+    print(img.shape, img.dtype)
+
+    mean_img = mean_filter(img, k=5)
+    median_img = median_filter(img, k=5)
+    gaussian_img = gaussian_filter(img, k=5, sigma=1.5)
+    contrast_img = contrast_stretching(img, s_min=0, s_max=255)
+    gamma_img = gamma_correction(img, gamma=0.7)
+    histogram_img = histogram_equalization(img)
+
+    # Window 1: Spatial Filters
+    fig1, axes1 = plt.subplots(1, 4, figsize=(20, 5))
+    axes1[0].imshow(img)
+    axes1[0].set_title("Original")
+    axes1[1].imshow(mean_img)
+    axes1[1].set_title("Mean Filter (k=5)")
+    axes1[2].imshow(median_img)
+    axes1[2].set_title("Median Filter (k=5)")
+    axes1[3].imshow(gaussian_img)
+    axes1[3].set_title("Gaussian Filter (k=5, sigma=1.5)")
+    fig1.savefig("results/filter_comparison.png")
+
+    # Window 2: Contrast Stretching
+    fig2, axes2 = plt.subplots(1, 2, figsize=(10, 5))
+    axes2[0].imshow(img)
+    axes2[0].set_title("Original")
+    axes2[1].imshow(contrast_img)
+    axes2[1].set_title("Contrast Stretching")
+    fig2.savefig("results/contrast_stretching.png")
+
+    # Window 3: Gamma Correction
+    fig3, axes3 = plt.subplots(1, 2, figsize=(10, 5))
+    axes3[0].imshow(img)
+    axes3[0].set_title("Original")
+    axes3[1].imshow(gamma_img)
+    axes3[1].set_title("Gamma Correction (gamma=1.0)")
+    fig3.savefig("results/gamma_correction.png")
+
+    # Window 4: Histogram Equalization
+    fig4, axes4 = plt.subplots(1, 2, figsize=(10, 5))
+    axes4[0].imshow(img)
+    axes4[0].set_title("Original")
+    axes4[1].imshow(histogram_img)
+    axes4[1].set_title("Histogram Equalization")
+    fig4.savefig("results/histogram_equalization.png")
+
+   # Window 5: Image Normalization
+    fig5, axes5 = plt.subplots(1, 5, figsize=(15, 5))
+
+    axes5[0].imshow(img)
+    axes5[0].set_title("Original")
+
+    axes5[1].imshow(normalize_image(img, color_space="gray", method="minmax"), cmap="gray")
+    axes5[1].set_title("Min-Max (Gray)")
+
+    axes5[2].imshow(normalize_image(img, color_space="hsv", method="minmax")[:, :, 2], cmap="gray")
+    axes5[2].set_title("Min-Max (HSV - V)")
+
+    axes5[3].imshow(normalize_image(img, color_space="gray", method="zscore"), cmap="gray")
+    axes5[3].set_title("Z-Score (Gray)")
+
+    axes5[4].imshow(normalize_image(img, color_space="hsv", method="zscore")[:, :, 2], cmap="gray")
+    axes5[4].set_title("Z-Score (HSV - V)")
+
+    fig5.savefig("results/normalization.png")
+
+    # Window 6: Image Resizing
+    fig6, axes6 = plt.subplots(1, 2, figsize=(10, 5))
+    axes6[0].imshow(img)
+    axes6[0].set_title("Original")
+    axes6[1].imshow(resize_image(img, target_size=(128, 128)))
+    axes6[1].set_title("Resized (128x128)")
+    fig6.savefig("results/resizing.png")
+    
+    plt.show()
+
+
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\src\run_hog.py ===
+
+import csv
+import json
+import os
+import platform
+import time
+
+import cv2
+import numpy as np
+
+from hog_features import (
+    DEFAULT_BINS,
+    DEFAULT_BLOCK_SIZE,
+    DEFAULT_CELL_SIZE,
+    build_hog_feature_dict,
+    extract_hog_pair,
+)
+
+
+def load_split_csv(csv_path: str) -> list[dict]:
+    """Read splits/train.csv, splits/val.csv, or splits/test.csv."""
+    with open(csv_path, "r", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def main(
+    size: int = 96,
+    prep_fn=None,
+    prep_desc: str = "resize_96x96",
+    cell_size: int = DEFAULT_CELL_SIZE,
+    block_size: int = DEFAULT_BLOCK_SIZE,
+    bins: int = DEFAULT_BINS,
+):
+    os.makedirs("features", exist_ok=True)
+    os.makedirs("results", exist_ok=True)
+
+    total_sec = 0.0
+    total_imgs = 0
+    memory_bytes = {}
+    dims = {}
+
+    for split_name in ("train", "val", "test"):
+        rows = load_split_csv(f"splits/{split_name}.csv")
+        hog_list, pooled_list, labels = [], [], []
+
+        for row in rows:
+            bgr = cv2.imread(row["image_path"])
+            if bgr is None:
+                raise FileNotFoundError(
+                    f"Could not read {row['image_path']}. Make sure dataset images exist in data/images/."
+                )
+
+            rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+            rgb = cv2.resize(rgb, (size, size), interpolation=cv2.INTER_AREA)
+
+            if prep_fn is not None:
+                rgb = prep_fn(rgb)
+            if rgb.dtype != np.uint8:
+                rgb = np.clip(rgb * 255, 0, 255).astype(np.uint8)
+
+            gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+
+            t0 = time.perf_counter()
+            hog_vec, pooled_vec = extract_hog_pair(
+                gray, cell_size=cell_size, block_size=block_size, bins=bins
+            )
+            total_sec += time.perf_counter() - t0
+            total_imgs += 1
+
+            hog_list.append(hog_vec)
+            pooled_list.append(pooled_vec)
+            labels.append(int(row["label"]))
+
+        hog_mat = np.vstack(hog_list).astype(np.float32)
+        pooled_mat = np.vstack(pooled_list).astype(np.float32)
+        label_arr = np.array(labels, dtype=np.int64)
+
+        if not np.isfinite(hog_mat).all() or not np.isfinite(pooled_mat).all():
+            raise ValueError(f"Non-finite values detected in {split_name} HOG features.")
+
+        np.save(f"features/{split_name}_hog.npy", hog_mat)
+        np.save(f"features/{split_name}_pooled_hog.npy", pooled_mat)
+        if not os.path.exists(f"features/{split_name}_labels.npy"):
+            np.save(f"features/{split_name}_labels.npy", label_arr)
+
+        memory_bytes[split_name] = {
+            "hog_bytes": int(hog_mat.nbytes),
+            "pooled_hog_bytes": int(pooled_mat.nbytes),
+        }
+        dims = {"hog": int(hog_mat.shape[1]), "pooled_hog": int(pooled_mat.shape[1])}
+        print(
+            f"Saved {split_name}: hog={hog_mat.shape} ({hog_mat.nbytes / 1e6:.2f} MB), "
+            f"pooled_hog={pooled_mat.shape} ({pooled_mat.nbytes / 1e6:.2f} MB)"
+        )
+
+    hog_dict = build_hog_feature_dict(
+        size=size,
+        prep=prep_desc,
+        cell_size=cell_size,
+        block_size=block_size,
+        bins=bins,
+    )
+    expected_dim = dims["hog"] + dims["pooled_hog"]
+    if len(hog_dict) != expected_dim:
+        raise AssertionError(
+            f"Dictionary length ({len(hog_dict)}) != feature dimensions ({expected_dim})."
+        )
+
+    with open("features/dict_hog.json", "w", encoding="utf-8") as f:
+        json.dump(hog_dict, f, indent=2)
+
+    total_hog_bytes = sum(v["hog_bytes"] for v in memory_bytes.values())
+    total_pooled_bytes = sum(v["pooled_hog_bytes"] for v in memory_bytes.values())
+    cost = {
+        "part": "hog",
+        "total_images": total_imgs,
+        "total_sec": round(total_sec, 3),
+        "ms_per_image": round((total_sec / max(1, total_imgs)) * 1000, 3),
+        "dims": dims,
+        "params": {
+            "cell_size": cell_size,
+            "block_size": block_size,
+            "bins": bins,
+            "pooling": "global+2x2_mean",
+        },
+        "memory_mb": {
+            "hog_all_splits": round(total_hog_bytes / (1024 * 1024), 3),
+            "pooled_hog_all_splits": round(total_pooled_bytes / (1024 * 1024), 3),
+            "total": round((total_hog_bytes + total_pooled_bytes) / (1024 * 1024), 3),
+        },
+        "resolution": f"{size}x{size}",
+        "preprocessing": prep_desc,
+        "hardware": f"{platform.system()} {platform.machine()} ({platform.processor()})",
+    }
+    with open("results/hog_cost.json", "w", encoding="utf-8") as f:
+        json.dump(cost, f, indent=2)
+    print("Done!", json.dumps(cost, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\src\run_my_part.py ===
+
+import csv
+import json
+import os
+import time
+import cv2
+import numpy as np
+from color_texture import extract_colour, extract_lbp, extract_glcm, build_feature_dict
+
+
+def load_split_csv(csv_path):
+    """Reads splits/train.csv, val.csv, or test.csv."""
+    with open(csv_path, "r", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+def main(size=96, prep_fn=None, prep_desc="resize_96x96"):
+    os.makedirs("features", exist_ok=True)
+    os.makedirs("results", exist_ok=True)
+
+    total_sec = 0.0
+    total_imgs = 0
+
+    for split_name in ("train", "val", "test"):
+        rows = load_split_csv(f"splits/{split_name}.csv")
+        col_list, lbp_list, glcm_list, labels = [], [], [], []
+
+        for row in rows:
+            bgr = cv2.imread(row["image_path"])
+            if bgr is None:
+                raise FileNotFoundError(
+                    f"Could not read {row['image_path']}. Make sure the dataset images are inside data/images/."
+                )
+
+            rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+            rgb = cv2.resize(rgb, (size, size), interpolation=cv2.INTER_AREA)
+
+            if prep_fn is not None:
+                rgb = prep_fn(rgb)
+            if rgb.dtype != np.uint8:
+                rgb = np.clip(rgb * 255, 0, 255).astype(np.uint8)
+
+            gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
+
+            t0 = time.perf_counter()
+            col_list.append(extract_colour(rgb))
+            lbp_list.append(extract_lbp(gray))
+            glcm_list.append(extract_glcm(gray))
+            total_sec += time.perf_counter() - t0
+            total_imgs += 1
+
+            labels.append(int(row["label"]))
+
+        np.save(f"features/{split_name}_colour.npy", np.vstack(col_list))
+        np.save(f"features/{split_name}_lbp.npy", np.vstack(lbp_list))
+        np.save(f"features/{split_name}_glcm.npy", np.vstack(glcm_list))
+        np.save(f"features/{split_name}_labels.npy", np.array(labels, dtype=np.int64))
+        print(f"Saved {split_name}: {len(labels)} images")
+
+    with open("features/dict_color_texture.json", "w", encoding="utf-8") as f:
+        json.dump(build_feature_dict(size=size, prep=prep_desc), f, indent=2)
+
+    cost = {
+        "part": "color_texture",
+        "total_images": total_imgs,
+        "total_sec": round(total_sec, 3),
+        "ms_per_image": round((total_sec / max(1, total_imgs)) * 1000, 3),
+        "dims": {"colour": 90, "lbp": 295, "glcm": 40},
+        "resolution": f"{size}x{size}",
+        "preprocessing": prep_desc,
+    }
+    with open("results/cost_color_texture.json", "w", encoding="utf-8") as f:
+        json.dump(cost, f, indent=2)
+    print("Done!", cost)
+
+
+if __name__ == "__main__":
+    main()    
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\Tests\test_color_texture.py ===
+
+import os
+import sys
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src")))
+
+import numpy as np
+from color_texture import extract_colour, extract_lbp, extract_glcm, build_feature_dict
+
+
+def test_all():
+    fake_img = np.full((96, 96, 3), 128, dtype=np.uint8)
+    c = extract_colour(fake_img)
+    l = extract_lbp(fake_img)
+    g = extract_glcm(fake_img)
+
+    assert c.shape == (90,)
+    assert l.shape == (295,)
+    assert g.shape == (40,)
+    assert np.isfinite(c).all() and np.isfinite(l).all() and np.isfinite(g).all()
+    assert len(build_feature_dict(96)) == 425
+    print("Test passed! Everything works.")
+
+
+if __name__ == "__main__":
+    test_all()
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\Tests\test_hog.py ===
+
+import os
+import sys
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src")))
+
+import numpy as np
+from hog_features import (
+    build_hog_feature_dict,
+    compute_hog_blocks,
+    extract_hog,
+    extract_hog_pair,
+    extract_pooled_hog,
+)
+
+
+def test_constant_intensity_no_nan_inf():
+    for val in (0, 128, 255):
+        const_rgb = np.full((96, 96, 3), val, dtype=np.uint8)
+        const_gray = np.full((96, 96), val, dtype=np.uint8)
+        for img in (const_rgb, const_gray):
+            hog = extract_hog(img)
+            pooled = extract_pooled_hog(img)
+            assert hog.ndim == 1 and hog.dtype == np.float32
+            assert pooled.ndim == 1 and pooled.dtype == np.float32
+            assert np.isfinite(hog).all(), f"Non-finite values in HOG for constant={val}"
+            assert np.isfinite(pooled).all(), f"Non-finite values in Pooled HOG for constant={val}"
+            assert np.allclose(hog, 0.0), "Constant image should produce zero gradients"
+            assert np.allclose(pooled, 0.0), "Constant image should produce zero pooled HOG"
+
+
+def test_synthetic_edge_response():
+    # Vertical step edge: strong horizontal gradient gx -> orientation near 0 deg (bin 0)
+    vert_edge = np.zeros((96, 96, 3), dtype=np.uint8)
+    vert_edge[:, 48:] = 255
+
+    # Horizontal step edge: strong vertical gradient gy -> orientation near 90 deg (bin 4)
+    horiz_edge = np.zeros((96, 96, 3), dtype=np.uint8)
+    horiz_edge[48:, :] = 255
+
+    hog_v, pooled_v = extract_hog_pair(vert_edge)
+    hog_h, pooled_h = extract_hog_pair(horiz_edge)
+
+    assert np.isfinite(hog_v).all() and np.isfinite(pooled_v).all()
+    assert np.isfinite(hog_h).all() and np.isfinite(pooled_h).all()
+    assert np.linalg.norm(hog_v) > 0.0
+    assert np.linalg.norm(pooled_v) > 0.0
+    assert np.linalg.norm(hog_h) > 0.0
+    assert np.linalg.norm(pooled_h) > 0.0
+    assert not np.allclose(hog_v, hog_h), "Vertical and horizontal edges must differ"
+
+    _, cell_hists_v = compute_hog_blocks(vert_edge)
+    _, cell_hists_h = compute_hog_blocks(horiz_edge)
+    # Sum across spatial cells to check dominant orientation bin
+    dom_bin_v = int(np.argmax(cell_hists_v.sum(axis=(0, 1))))
+    dom_bin_h = int(np.argmax(cell_hists_h.sum(axis=(0, 1))))
+    assert dom_bin_v == 0, f"Expected vertical edge dominant bin 0 (0 deg), got {dom_bin_v}"
+    assert dom_bin_h == 4, f"Expected horizontal edge dominant bin 4 (90 deg), got {dom_bin_h}"
+
+
+def test_dimensions_and_dict_match():
+    img = np.random.default_rng(42).integers(0, 256, size=(96, 96, 3), dtype=np.uint8)
+    hog = extract_hog(img)
+    pooled = extract_pooled_hog(img)
+    hog_pair, pooled_pair = extract_hog_pair(img)
+
+    assert np.allclose(hog, hog_pair)
+    assert np.allclose(pooled, pooled_pair)
+    assert hog.shape == (4356,)
+    assert pooled.shape == (180,)
+    assert pooled.shape[0] < hog.shape[0]
+
+    hog_dict = build_hog_feature_dict(size=96, prep="resize_96x96")
+    assert len(hog_dict) == hog.shape[0] + pooled.shape[0]
+
+    required_keys = {"index", "name", "method", "how_computed", "preprocessing", "resolution"}
+    for idx, entry in enumerate(hog_dict):
+        assert set(entry.keys()) == required_keys
+        assert entry["index"] == idx
+        assert entry["resolution"] == "96x96"
+        assert entry["preprocessing"] == "resize_96x96"
+
+    assert hog_dict[0]["name"] == "hog_0"
+    assert hog_dict[0]["method"] == "Handcrafted_HOG"
+    assert hog_dict[4355]["name"] == "hog_4355"
+    assert hog_dict[4356]["name"] == "pooled_hog_0"
+    assert hog_dict[4356]["method"] == "Handcrafted_Pooled_HOG"
+    assert hog_dict[-1]["name"] == "pooled_hog_179"
+
+
+if __name__ == "__main__":
+    test_constant_intensity_no_nan_inf()
+    test_synthetic_edge_response()
+    test_dimensions_and_dict_match()
+    print("All HOG tests passed!")
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\Tests\test_merge_handcrafted.py ===
+
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src")))
+
+import numpy as np
+import merge_handcrafted as mh
+
+
+def test_merge_handcrafted_end_to_end(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    os.makedirs("features", exist_ok=True)
+    os.makedirs("results", exist_ok=True)
+
+    rng = np.random.default_rng(7)
+    split_counts = {"train": 5, "val": 3, "test": 4}
+    dims = {"colour": 90, "lbp": 295, "glcm": 40, "hog": 4356, "pooled_hog": 180}
+
+    for split, n in split_counts.items():
+        for family, d in dims.items():
+            mat = rng.random((n, d), dtype=np.float32)
+            np.save(f"features/{split}_{family}.npy", mat)
+        np.save(f"features/{split}_labels.npy", np.arange(n, dtype=np.int64))
+
+    dict_ct = [
+        {
+            "index": i,
+            "name": f"ct_{i}",
+            "method": "Handcrafted_CT",
+            "how_computed": "test",
+            "preprocessing": "resize_96x96",
+            "resolution": "96x96",
+        }
+        for i in range(425)
+    ]
+    dict_hog = [
+        {
+            "index": i,
+            "name": f"hog_{i}" if i < 4356 else f"pooled_hog_{i - 4356}",
+            "method": "Handcrafted_HOG" if i < 4356 else "Handcrafted_Pooled_HOG",
+            "how_computed": "test",
+            "preprocessing": "resize_96x96",
+            "resolution": "96x96",
+        }
+        for i in range(4356 + 180)
+    ]
+
+    with open("features/dict_color_texture.json", "w", encoding="utf-8") as f:
+        json.dump(dict_ct, f)
+    with open("features/dict_hog.json", "w", encoding="utf-8") as f:
+        json.dump(dict_hog, f)
+
+    with open("results/cost_color_texture.json", "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "part": "color_texture",
+                "total_images": 12,
+                "total_sec": 0.1,
+                "ms_per_image": 3.0,
+                "dims": {"colour": 90, "lbp": 295, "glcm": 40},
+                "resolution": "96x96",
+                "preprocessing": "resize_96x96",
+            },
+            f,
+        )
+    with open("results/hog_cost.json", "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "part": "hog",
+                "total_images": 12,
+                "total_sec": 0.05,
+                "ms_per_image": 1.2,
+                "dims": {"hog": 4356, "pooled_hog": 180},
+                "resolution": "96x96",
+                "preprocessing": "resize_96x96",
+                "hardware": "test-cpu",
+            },
+            f,
+        )
+
+    mh.main()
+
+    expected_cols = sum(dims.values())
+    for split, n in split_counts.items():
+        merged = np.load(f"features/{split}_handcrafted.npy")
+        assert merged.shape == (n, expected_cols)
+        assert merged.dtype == np.float32
+        assert np.isfinite(merged).all()
+        # Verify exact horizontal concatenation order
+        col_end = dims["colour"]
+        assert np.allclose(merged[:, :col_end], np.load(f"features/{split}_colour.npy"))
+        assert np.allclose(merged[:, -dims["pooled_hog"] :], np.load(f"features/{split}_pooled_hog.npy"))
+
+    with open("features/handcrafted_feature_dictionary.json", "r", encoding="utf-8") as f:
+        merged_dict = json.load(f)
+    assert len(merged_dict) == expected_cols
+    assert [d["index"] for d in merged_dict] == list(range(expected_cols))
+    assert merged_dict[0]["name"] == "ct_0"
+    assert merged_dict[425]["name"] == "hog_0"
+    assert merged_dict[-1]["name"] == "pooled_hog_179"
+
+    with open("results/handcrafted_cost.json", "r", encoding="utf-8") as f:
+        merged_cost = json.load(f)
+    assert merged_cost["total_ms_per_image"] == 4.2
+    assert merged_cost["total_features"] == expected_cols
+
+=== D:\Desktop\Computer Vision\Project\CSE482-Project\Abdallah-m1-hog-github\README.md ===
+
+# CSE482-Project
+This is my project for my computer vision class.

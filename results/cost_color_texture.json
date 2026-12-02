@@ -1,8 +1,8 @@
 {
   "part": "color_texture",
   "total_images": 7349,
-  "total_sec": 22.106,
-  "ms_per_image": 3.008,
+  "total_sec": 28.324,
+  "ms_per_image": 3.854,
   "dims": {
     "colour": 90,
     "lbp": 295,
