@@ -7,6 +7,8 @@ import time
 import cv2
 import numpy as np
 
+from preprocessing import gaussian_filter
+
 from hog_features import (
     DEFAULT_BINS,
     DEFAULT_BLOCK_SIZE,
@@ -137,4 +139,8 @@ def main(
 
 
 if __name__ == "__main__":
-    main()
+    main(
+        size=96,
+        prep_fn=lambda im: gaussian_filter(im, k=3, sigma=1.0),
+        prep_desc="resize_96x96+gaussian_k3_sigma1.0",
+    )

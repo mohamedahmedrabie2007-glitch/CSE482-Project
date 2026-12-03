@@ -1,13 +1,13 @@
 {
   "part": "color_texture",
   "total_images": 7349,
-  "total_sec": 28.324,
-  "ms_per_image": 3.854,
+  "total_sec": 25.05,
+  "ms_per_image": 3.409,
   "dims": {
     "colour": 90,
     "lbp": 295,
     "glcm": 40
   },
   "resolution": "96x96",
-  "preprocessing": "resize_96x96"
+  "preprocessing": "resize_96x96+gaussian_k3_sigma1.0"
 }

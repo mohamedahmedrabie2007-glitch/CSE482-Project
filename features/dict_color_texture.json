@@ -4,7 +4,7 @@
     "name": "color_R_mean",
     "method": "Handcrafted_Colour",
     "how_computed": "mean of R channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -12,7 +12,7 @@
     "name": "color_R_std",
     "method": "Handcrafted_Colour",
     "how_computed": "std of R channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -20,7 +20,7 @@
     "name": "color_R_skew",
     "method": "Handcrafted_Colour",
     "how_computed": "skew of R channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -28,7 +28,7 @@
     "name": "color_R_kurt",
     "method": "Handcrafted_Colour",
     "how_computed": "kurt of R channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -36,7 +36,7 @@
     "name": "color_G_mean",
     "method": "Handcrafted_Colour",
     "how_computed": "mean of G channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -44,7 +44,7 @@
     "name": "color_G_std",
     "method": "Handcrafted_Colour",
     "how_computed": "std of G channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -52,7 +52,7 @@
     "name": "color_G_skew",
     "method": "Handcrafted_Colour",
     "how_computed": "skew of G channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -60,7 +60,7 @@
     "name": "color_G_kurt",
     "method": "Handcrafted_Colour",
     "how_computed": "kurt of G channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -68,7 +68,7 @@
     "name": "color_B_mean",
     "method": "Handcrafted_Colour",
     "how_computed": "mean of B channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -76,7 +76,7 @@
     "name": "color_B_std",
     "method": "Handcrafted_Colour",
     "how_computed": "std of B channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -84,7 +84,7 @@
     "name": "color_B_skew",
     "method": "Handcrafted_Colour",
     "how_computed": "skew of B channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -92,7 +92,7 @@
     "name": "color_B_kurt",
     "method": "Handcrafted_Colour",
     "how_computed": "kurt of B channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -100,7 +100,7 @@
     "name": "color_H_mean",
     "method": "Handcrafted_Colour",
     "how_computed": "mean of H channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -108,7 +108,7 @@
     "name": "color_H_std",
     "method": "Handcrafted_Colour",
     "how_computed": "std of H channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -116,7 +116,7 @@
     "name": "color_H_skew",
     "method": "Handcrafted_Colour",
     "how_computed": "skew of H channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -124,7 +124,7 @@
     "name": "color_H_kurt",
     "method": "Handcrafted_Colour",
     "how_computed": "kurt of H channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -132,7 +132,7 @@
     "name": "color_S_mean",
     "method": "Handcrafted_Colour",
     "how_computed": "mean of S channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -140,7 +140,7 @@
     "name": "color_S_std",
     "method": "Handcrafted_Colour",
     "how_computed": "std of S channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -148,7 +148,7 @@
     "name": "color_S_skew",
     "method": "Handcrafted_Colour",
     "how_computed": "skew of S channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -156,7 +156,7 @@
     "name": "color_S_kurt",
     "method": "Handcrafted_Colour",
     "how_computed": "kurt of S channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -164,7 +164,7 @@
     "name": "color_V_mean",
     "method": "Handcrafted_Colour",
     "how_computed": "mean of V channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -172,7 +172,7 @@
     "name": "color_V_std",
     "method": "Handcrafted_Colour",
     "how_computed": "std of V channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -180,7 +180,7 @@
     "name": "color_V_skew",
     "method": "Handcrafted_Colour",
     "how_computed": "skew of V channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -188,7 +188,7 @@
     "name": "color_V_kurt",
     "method": "Handcrafted_Colour",
     "how_computed": "kurt of V channel",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -196,7 +196,7 @@
     "name": "color_R_bin0",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -204,7 +204,7 @@
     "name": "color_R_bin1",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -212,7 +212,7 @@
     "name": "color_R_bin2",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -220,7 +220,7 @@
     "name": "color_R_bin3",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -228,7 +228,7 @@
     "name": "color_R_bin4",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -236,7 +236,7 @@
     "name": "color_R_bin5",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -244,7 +244,7 @@
     "name": "color_R_bin6",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -252,7 +252,7 @@
     "name": "color_R_bin7",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -260,7 +260,7 @@
     "name": "color_R_bin8",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -268,7 +268,7 @@
     "name": "color_R_bin9",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -276,7 +276,7 @@
     "name": "color_R_bin10",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -284,7 +284,7 @@
     "name": "color_R_bin11",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -292,7 +292,7 @@
     "name": "color_R_bin12",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -300,7 +300,7 @@
     "name": "color_R_bin13",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -308,7 +308,7 @@
     "name": "color_R_bin14",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -316,7 +316,7 @@
     "name": "color_R_bin15",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized R histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -324,7 +324,7 @@
     "name": "color_G_bin0",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -332,7 +332,7 @@
     "name": "color_G_bin1",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -340,7 +340,7 @@
     "name": "color_G_bin2",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -348,7 +348,7 @@
     "name": "color_G_bin3",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -356,7 +356,7 @@
     "name": "color_G_bin4",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -364,7 +364,7 @@
     "name": "color_G_bin5",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -372,7 +372,7 @@
     "name": "color_G_bin6",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -380,7 +380,7 @@
     "name": "color_G_bin7",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -388,7 +388,7 @@
     "name": "color_G_bin8",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -396,7 +396,7 @@
     "name": "color_G_bin9",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -404,7 +404,7 @@
     "name": "color_G_bin10",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -412,7 +412,7 @@
     "name": "color_G_bin11",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -420,7 +420,7 @@
     "name": "color_G_bin12",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -428,7 +428,7 @@
     "name": "color_G_bin13",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -436,7 +436,7 @@
     "name": "color_G_bin14",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -444,7 +444,7 @@
     "name": "color_G_bin15",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized G histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -452,7 +452,7 @@
     "name": "color_B_bin0",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -460,7 +460,7 @@
     "name": "color_B_bin1",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -468,7 +468,7 @@
     "name": "color_B_bin2",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -476,7 +476,7 @@
     "name": "color_B_bin3",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -484,7 +484,7 @@
     "name": "color_B_bin4",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -492,7 +492,7 @@
     "name": "color_B_bin5",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -500,7 +500,7 @@
     "name": "color_B_bin6",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -508,7 +508,7 @@
     "name": "color_B_bin7",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -516,7 +516,7 @@
     "name": "color_B_bin8",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -524,7 +524,7 @@
     "name": "color_B_bin9",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -532,7 +532,7 @@
     "name": "color_B_bin10",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -540,7 +540,7 @@
     "name": "color_B_bin11",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -548,7 +548,7 @@
     "name": "color_B_bin12",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -556,7 +556,7 @@
     "name": "color_B_bin13",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -564,7 +564,7 @@
     "name": "color_B_bin14",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -572,7 +572,7 @@
     "name": "color_B_bin15",
     "method": "Handcrafted_Colour",
     "how_computed": "16-bin normalized B histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -580,7 +580,7 @@
     "name": "color_H_bin0",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -588,7 +588,7 @@
     "name": "color_H_bin1",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -596,7 +596,7 @@
     "name": "color_H_bin2",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -604,7 +604,7 @@
     "name": "color_H_bin3",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -612,7 +612,7 @@
     "name": "color_H_bin4",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -620,7 +620,7 @@
     "name": "color_H_bin5",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -628,7 +628,7 @@
     "name": "color_H_bin6",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -636,7 +636,7 @@
     "name": "color_H_bin7",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -644,7 +644,7 @@
     "name": "color_H_bin8",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -652,7 +652,7 @@
     "name": "color_H_bin9",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -660,7 +660,7 @@
     "name": "color_H_bin10",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -668,7 +668,7 @@
     "name": "color_H_bin11",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -676,7 +676,7 @@
     "name": "color_H_bin12",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -684,7 +684,7 @@
     "name": "color_H_bin13",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -692,7 +692,7 @@
     "name": "color_H_bin14",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -700,7 +700,7 @@
     "name": "color_H_bin15",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -708,7 +708,7 @@
     "name": "color_H_bin16",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -716,7 +716,7 @@
     "name": "color_H_bin17",
     "method": "Handcrafted_Colour",
     "how_computed": "18-bin normalized Hue histogram",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -724,7 +724,7 @@
     "name": "lbp_global_bin0",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -732,7 +732,7 @@
     "name": "lbp_global_bin1",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -740,7 +740,7 @@
     "name": "lbp_global_bin2",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -748,7 +748,7 @@
     "name": "lbp_global_bin3",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -756,7 +756,7 @@
     "name": "lbp_global_bin4",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -764,7 +764,7 @@
     "name": "lbp_global_bin5",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -772,7 +772,7 @@
     "name": "lbp_global_bin6",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -780,7 +780,7 @@
     "name": "lbp_global_bin7",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -788,7 +788,7 @@
     "name": "lbp_global_bin8",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -796,7 +796,7 @@
     "name": "lbp_global_bin9",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -804,7 +804,7 @@
     "name": "lbp_global_bin10",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -812,7 +812,7 @@
     "name": "lbp_global_bin11",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -820,7 +820,7 @@
     "name": "lbp_global_bin12",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -828,7 +828,7 @@
     "name": "lbp_global_bin13",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -836,7 +836,7 @@
     "name": "lbp_global_bin14",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -844,7 +844,7 @@
     "name": "lbp_global_bin15",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -852,7 +852,7 @@
     "name": "lbp_global_bin16",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -860,7 +860,7 @@
     "name": "lbp_global_bin17",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -868,7 +868,7 @@
     "name": "lbp_global_bin18",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -876,7 +876,7 @@
     "name": "lbp_global_bin19",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -884,7 +884,7 @@
     "name": "lbp_global_bin20",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -892,7 +892,7 @@
     "name": "lbp_global_bin21",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -900,7 +900,7 @@
     "name": "lbp_global_bin22",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -908,7 +908,7 @@
     "name": "lbp_global_bin23",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -916,7 +916,7 @@
     "name": "lbp_global_bin24",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -924,7 +924,7 @@
     "name": "lbp_global_bin25",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -932,7 +932,7 @@
     "name": "lbp_global_bin26",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -940,7 +940,7 @@
     "name": "lbp_global_bin27",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -948,7 +948,7 @@
     "name": "lbp_global_bin28",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -956,7 +956,7 @@
     "name": "lbp_global_bin29",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -964,7 +964,7 @@
     "name": "lbp_global_bin30",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -972,7 +972,7 @@
     "name": "lbp_global_bin31",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -980,7 +980,7 @@
     "name": "lbp_global_bin32",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -988,7 +988,7 @@
     "name": "lbp_global_bin33",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -996,7 +996,7 @@
     "name": "lbp_global_bin34",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1004,7 +1004,7 @@
     "name": "lbp_global_bin35",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1012,7 +1012,7 @@
     "name": "lbp_global_bin36",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1020,7 +1020,7 @@
     "name": "lbp_global_bin37",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1028,7 +1028,7 @@
     "name": "lbp_global_bin38",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1036,7 +1036,7 @@
     "name": "lbp_global_bin39",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1044,7 +1044,7 @@
     "name": "lbp_global_bin40",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1052,7 +1052,7 @@
     "name": "lbp_global_bin41",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1060,7 +1060,7 @@
     "name": "lbp_global_bin42",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1068,7 +1068,7 @@
     "name": "lbp_global_bin43",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1076,7 +1076,7 @@
     "name": "lbp_global_bin44",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1084,7 +1084,7 @@
     "name": "lbp_global_bin45",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1092,7 +1092,7 @@
     "name": "lbp_global_bin46",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1100,7 +1100,7 @@
     "name": "lbp_global_bin47",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1108,7 +1108,7 @@
     "name": "lbp_global_bin48",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1116,7 +1116,7 @@
     "name": "lbp_global_bin49",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1124,7 +1124,7 @@
     "name": "lbp_global_bin50",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1132,7 +1132,7 @@
     "name": "lbp_global_bin51",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1140,7 +1140,7 @@
     "name": "lbp_global_bin52",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1148,7 +1148,7 @@
     "name": "lbp_global_bin53",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1156,7 +1156,7 @@
     "name": "lbp_global_bin54",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1164,7 +1164,7 @@
     "name": "lbp_global_bin55",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1172,7 +1172,7 @@
     "name": "lbp_global_bin56",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1180,7 +1180,7 @@
     "name": "lbp_global_bin57",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1188,7 +1188,7 @@
     "name": "lbp_global_bin58",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on global",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1196,7 +1196,7 @@
     "name": "lbp_top_left_bin0",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1204,7 +1204,7 @@
     "name": "lbp_top_left_bin1",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1212,7 +1212,7 @@
     "name": "lbp_top_left_bin2",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1220,7 +1220,7 @@
     "name": "lbp_top_left_bin3",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1228,7 +1228,7 @@
     "name": "lbp_top_left_bin4",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1236,7 +1236,7 @@
     "name": "lbp_top_left_bin5",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1244,7 +1244,7 @@
     "name": "lbp_top_left_bin6",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1252,7 +1252,7 @@
     "name": "lbp_top_left_bin7",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1260,7 +1260,7 @@
     "name": "lbp_top_left_bin8",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1268,7 +1268,7 @@
     "name": "lbp_top_left_bin9",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1276,7 +1276,7 @@
     "name": "lbp_top_left_bin10",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1284,7 +1284,7 @@
     "name": "lbp_top_left_bin11",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1292,7 +1292,7 @@
     "name": "lbp_top_left_bin12",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1300,7 +1300,7 @@
     "name": "lbp_top_left_bin13",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1308,7 +1308,7 @@
     "name": "lbp_top_left_bin14",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1316,7 +1316,7 @@
     "name": "lbp_top_left_bin15",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1324,7 +1324,7 @@
     "name": "lbp_top_left_bin16",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1332,7 +1332,7 @@
     "name": "lbp_top_left_bin17",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1340,7 +1340,7 @@
     "name": "lbp_top_left_bin18",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1348,7 +1348,7 @@
     "name": "lbp_top_left_bin19",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1356,7 +1356,7 @@
     "name": "lbp_top_left_bin20",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1364,7 +1364,7 @@
     "name": "lbp_top_left_bin21",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1372,7 +1372,7 @@
     "name": "lbp_top_left_bin22",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1380,7 +1380,7 @@
     "name": "lbp_top_left_bin23",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1388,7 +1388,7 @@
     "name": "lbp_top_left_bin24",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1396,7 +1396,7 @@
     "name": "lbp_top_left_bin25",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1404,7 +1404,7 @@
     "name": "lbp_top_left_bin26",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1412,7 +1412,7 @@
     "name": "lbp_top_left_bin27",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1420,7 +1420,7 @@
     "name": "lbp_top_left_bin28",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1428,7 +1428,7 @@
     "name": "lbp_top_left_bin29",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1436,7 +1436,7 @@
     "name": "lbp_top_left_bin30",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1444,7 +1444,7 @@
     "name": "lbp_top_left_bin31",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1452,7 +1452,7 @@
     "name": "lbp_top_left_bin32",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1460,7 +1460,7 @@
     "name": "lbp_top_left_bin33",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1468,7 +1468,7 @@
     "name": "lbp_top_left_bin34",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1476,7 +1476,7 @@
     "name": "lbp_top_left_bin35",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1484,7 +1484,7 @@
     "name": "lbp_top_left_bin36",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1492,7 +1492,7 @@
     "name": "lbp_top_left_bin37",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1500,7 +1500,7 @@
     "name": "lbp_top_left_bin38",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1508,7 +1508,7 @@
     "name": "lbp_top_left_bin39",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1516,7 +1516,7 @@
     "name": "lbp_top_left_bin40",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1524,7 +1524,7 @@
     "name": "lbp_top_left_bin41",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1532,7 +1532,7 @@
     "name": "lbp_top_left_bin42",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1540,7 +1540,7 @@
     "name": "lbp_top_left_bin43",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1548,7 +1548,7 @@
     "name": "lbp_top_left_bin44",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1556,7 +1556,7 @@
     "name": "lbp_top_left_bin45",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1564,7 +1564,7 @@
     "name": "lbp_top_left_bin46",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1572,7 +1572,7 @@
     "name": "lbp_top_left_bin47",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1580,7 +1580,7 @@
     "name": "lbp_top_left_bin48",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1588,7 +1588,7 @@
     "name": "lbp_top_left_bin49",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1596,7 +1596,7 @@
     "name": "lbp_top_left_bin50",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1604,7 +1604,7 @@
     "name": "lbp_top_left_bin51",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1612,7 +1612,7 @@
     "name": "lbp_top_left_bin52",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1620,7 +1620,7 @@
     "name": "lbp_top_left_bin53",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1628,7 +1628,7 @@
     "name": "lbp_top_left_bin54",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1636,7 +1636,7 @@
     "name": "lbp_top_left_bin55",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1644,7 +1644,7 @@
     "name": "lbp_top_left_bin56",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1652,7 +1652,7 @@
     "name": "lbp_top_left_bin57",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1660,7 +1660,7 @@
     "name": "lbp_top_left_bin58",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1668,7 +1668,7 @@
     "name": "lbp_top_right_bin0",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1676,7 +1676,7 @@
     "name": "lbp_top_right_bin1",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1684,7 +1684,7 @@
     "name": "lbp_top_right_bin2",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1692,7 +1692,7 @@
     "name": "lbp_top_right_bin3",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1700,7 +1700,7 @@
     "name": "lbp_top_right_bin4",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1708,7 +1708,7 @@
     "name": "lbp_top_right_bin5",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1716,7 +1716,7 @@
     "name": "lbp_top_right_bin6",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1724,7 +1724,7 @@
     "name": "lbp_top_right_bin7",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1732,7 +1732,7 @@
     "name": "lbp_top_right_bin8",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1740,7 +1740,7 @@
     "name": "lbp_top_right_bin9",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1748,7 +1748,7 @@
     "name": "lbp_top_right_bin10",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1756,7 +1756,7 @@
     "name": "lbp_top_right_bin11",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1764,7 +1764,7 @@
     "name": "lbp_top_right_bin12",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1772,7 +1772,7 @@
     "name": "lbp_top_right_bin13",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1780,7 +1780,7 @@
     "name": "lbp_top_right_bin14",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1788,7 +1788,7 @@
     "name": "lbp_top_right_bin15",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1796,7 +1796,7 @@
     "name": "lbp_top_right_bin16",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1804,7 +1804,7 @@
     "name": "lbp_top_right_bin17",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1812,7 +1812,7 @@
     "name": "lbp_top_right_bin18",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1820,7 +1820,7 @@
     "name": "lbp_top_right_bin19",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1828,7 +1828,7 @@
     "name": "lbp_top_right_bin20",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1836,7 +1836,7 @@
     "name": "lbp_top_right_bin21",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1844,7 +1844,7 @@
     "name": "lbp_top_right_bin22",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1852,7 +1852,7 @@
     "name": "lbp_top_right_bin23",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1860,7 +1860,7 @@
     "name": "lbp_top_right_bin24",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1868,7 +1868,7 @@
     "name": "lbp_top_right_bin25",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1876,7 +1876,7 @@
     "name": "lbp_top_right_bin26",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1884,7 +1884,7 @@
     "name": "lbp_top_right_bin27",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1892,7 +1892,7 @@
     "name": "lbp_top_right_bin28",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1900,7 +1900,7 @@
     "name": "lbp_top_right_bin29",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1908,7 +1908,7 @@
     "name": "lbp_top_right_bin30",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1916,7 +1916,7 @@
     "name": "lbp_top_right_bin31",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1924,7 +1924,7 @@
     "name": "lbp_top_right_bin32",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1932,7 +1932,7 @@
     "name": "lbp_top_right_bin33",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1940,7 +1940,7 @@
     "name": "lbp_top_right_bin34",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1948,7 +1948,7 @@
     "name": "lbp_top_right_bin35",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1956,7 +1956,7 @@
     "name": "lbp_top_right_bin36",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1964,7 +1964,7 @@
     "name": "lbp_top_right_bin37",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1972,7 +1972,7 @@
     "name": "lbp_top_right_bin38",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1980,7 +1980,7 @@
     "name": "lbp_top_right_bin39",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1988,7 +1988,7 @@
     "name": "lbp_top_right_bin40",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -1996,7 +1996,7 @@
     "name": "lbp_top_right_bin41",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2004,7 +2004,7 @@
     "name": "lbp_top_right_bin42",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2012,7 +2012,7 @@
     "name": "lbp_top_right_bin43",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2020,7 +2020,7 @@
     "name": "lbp_top_right_bin44",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2028,7 +2028,7 @@
     "name": "lbp_top_right_bin45",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2036,7 +2036,7 @@
     "name": "lbp_top_right_bin46",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2044,7 +2044,7 @@
     "name": "lbp_top_right_bin47",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2052,7 +2052,7 @@
     "name": "lbp_top_right_bin48",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2060,7 +2060,7 @@
     "name": "lbp_top_right_bin49",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2068,7 +2068,7 @@
     "name": "lbp_top_right_bin50",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2076,7 +2076,7 @@
     "name": "lbp_top_right_bin51",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2084,7 +2084,7 @@
     "name": "lbp_top_right_bin52",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2092,7 +2092,7 @@
     "name": "lbp_top_right_bin53",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2100,7 +2100,7 @@
     "name": "lbp_top_right_bin54",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2108,7 +2108,7 @@
     "name": "lbp_top_right_bin55",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2116,7 +2116,7 @@
     "name": "lbp_top_right_bin56",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2124,7 +2124,7 @@
     "name": "lbp_top_right_bin57",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2132,7 +2132,7 @@
     "name": "lbp_top_right_bin58",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on top_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2140,7 +2140,7 @@
     "name": "lbp_bottom_left_bin0",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2148,7 +2148,7 @@
     "name": "lbp_bottom_left_bin1",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2156,7 +2156,7 @@
     "name": "lbp_bottom_left_bin2",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2164,7 +2164,7 @@
     "name": "lbp_bottom_left_bin3",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2172,7 +2172,7 @@
     "name": "lbp_bottom_left_bin4",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2180,7 +2180,7 @@
     "name": "lbp_bottom_left_bin5",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2188,7 +2188,7 @@
     "name": "lbp_bottom_left_bin6",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2196,7 +2196,7 @@
     "name": "lbp_bottom_left_bin7",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2204,7 +2204,7 @@
     "name": "lbp_bottom_left_bin8",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2212,7 +2212,7 @@
     "name": "lbp_bottom_left_bin9",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2220,7 +2220,7 @@
     "name": "lbp_bottom_left_bin10",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2228,7 +2228,7 @@
     "name": "lbp_bottom_left_bin11",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2236,7 +2236,7 @@
     "name": "lbp_bottom_left_bin12",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2244,7 +2244,7 @@
     "name": "lbp_bottom_left_bin13",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2252,7 +2252,7 @@
     "name": "lbp_bottom_left_bin14",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2260,7 +2260,7 @@
     "name": "lbp_bottom_left_bin15",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2268,7 +2268,7 @@
     "name": "lbp_bottom_left_bin16",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2276,7 +2276,7 @@
     "name": "lbp_bottom_left_bin17",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2284,7 +2284,7 @@
     "name": "lbp_bottom_left_bin18",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2292,7 +2292,7 @@
     "name": "lbp_bottom_left_bin19",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2300,7 +2300,7 @@
     "name": "lbp_bottom_left_bin20",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2308,7 +2308,7 @@
     "name": "lbp_bottom_left_bin21",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2316,7 +2316,7 @@
     "name": "lbp_bottom_left_bin22",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2324,7 +2324,7 @@
     "name": "lbp_bottom_left_bin23",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2332,7 +2332,7 @@
     "name": "lbp_bottom_left_bin24",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2340,7 +2340,7 @@
     "name": "lbp_bottom_left_bin25",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2348,7 +2348,7 @@
     "name": "lbp_bottom_left_bin26",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2356,7 +2356,7 @@
     "name": "lbp_bottom_left_bin27",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2364,7 +2364,7 @@
     "name": "lbp_bottom_left_bin28",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2372,7 +2372,7 @@
     "name": "lbp_bottom_left_bin29",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2380,7 +2380,7 @@
     "name": "lbp_bottom_left_bin30",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2388,7 +2388,7 @@
     "name": "lbp_bottom_left_bin31",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2396,7 +2396,7 @@
     "name": "lbp_bottom_left_bin32",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2404,7 +2404,7 @@
     "name": "lbp_bottom_left_bin33",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2412,7 +2412,7 @@
     "name": "lbp_bottom_left_bin34",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2420,7 +2420,7 @@
     "name": "lbp_bottom_left_bin35",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2428,7 +2428,7 @@
     "name": "lbp_bottom_left_bin36",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2436,7 +2436,7 @@
     "name": "lbp_bottom_left_bin37",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2444,7 +2444,7 @@
     "name": "lbp_bottom_left_bin38",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2452,7 +2452,7 @@
     "name": "lbp_bottom_left_bin39",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2460,7 +2460,7 @@
     "name": "lbp_bottom_left_bin40",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2468,7 +2468,7 @@
     "name": "lbp_bottom_left_bin41",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2476,7 +2476,7 @@
     "name": "lbp_bottom_left_bin42",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2484,7 +2484,7 @@
     "name": "lbp_bottom_left_bin43",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2492,7 +2492,7 @@
     "name": "lbp_bottom_left_bin44",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2500,7 +2500,7 @@
     "name": "lbp_bottom_left_bin45",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2508,7 +2508,7 @@
     "name": "lbp_bottom_left_bin46",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2516,7 +2516,7 @@
     "name": "lbp_bottom_left_bin47",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2524,7 +2524,7 @@
     "name": "lbp_bottom_left_bin48",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2532,7 +2532,7 @@
     "name": "lbp_bottom_left_bin49",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2540,7 +2540,7 @@
     "name": "lbp_bottom_left_bin50",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2548,7 +2548,7 @@
     "name": "lbp_bottom_left_bin51",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2556,7 +2556,7 @@
     "name": "lbp_bottom_left_bin52",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2564,7 +2564,7 @@
     "name": "lbp_bottom_left_bin53",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2572,7 +2572,7 @@
     "name": "lbp_bottom_left_bin54",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2580,7 +2580,7 @@
     "name": "lbp_bottom_left_bin55",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2588,7 +2588,7 @@
     "name": "lbp_bottom_left_bin56",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2596,7 +2596,7 @@
     "name": "lbp_bottom_left_bin57",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2604,7 +2604,7 @@
     "name": "lbp_bottom_left_bin58",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_left",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2612,7 +2612,7 @@
     "name": "lbp_bottom_right_bin0",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2620,7 +2620,7 @@
     "name": "lbp_bottom_right_bin1",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2628,7 +2628,7 @@
     "name": "lbp_bottom_right_bin2",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2636,7 +2636,7 @@
     "name": "lbp_bottom_right_bin3",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2644,7 +2644,7 @@
     "name": "lbp_bottom_right_bin4",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2652,7 +2652,7 @@
     "name": "lbp_bottom_right_bin5",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2660,7 +2660,7 @@
     "name": "lbp_bottom_right_bin6",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2668,7 +2668,7 @@
     "name": "lbp_bottom_right_bin7",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2676,7 +2676,7 @@
     "name": "lbp_bottom_right_bin8",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2684,7 +2684,7 @@
     "name": "lbp_bottom_right_bin9",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2692,7 +2692,7 @@
     "name": "lbp_bottom_right_bin10",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2700,7 +2700,7 @@
     "name": "lbp_bottom_right_bin11",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2708,7 +2708,7 @@
     "name": "lbp_bottom_right_bin12",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2716,7 +2716,7 @@
     "name": "lbp_bottom_right_bin13",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2724,7 +2724,7 @@
     "name": "lbp_bottom_right_bin14",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2732,7 +2732,7 @@
     "name": "lbp_bottom_right_bin15",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2740,7 +2740,7 @@
     "name": "lbp_bottom_right_bin16",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2748,7 +2748,7 @@
     "name": "lbp_bottom_right_bin17",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2756,7 +2756,7 @@
     "name": "lbp_bottom_right_bin18",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2764,7 +2764,7 @@
     "name": "lbp_bottom_right_bin19",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2772,7 +2772,7 @@
     "name": "lbp_bottom_right_bin20",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2780,7 +2780,7 @@
     "name": "lbp_bottom_right_bin21",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2788,7 +2788,7 @@
     "name": "lbp_bottom_right_bin22",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2796,7 +2796,7 @@
     "name": "lbp_bottom_right_bin23",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2804,7 +2804,7 @@
     "name": "lbp_bottom_right_bin24",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2812,7 +2812,7 @@
     "name": "lbp_bottom_right_bin25",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2820,7 +2820,7 @@
     "name": "lbp_bottom_right_bin26",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2828,7 +2828,7 @@
     "name": "lbp_bottom_right_bin27",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2836,7 +2836,7 @@
     "name": "lbp_bottom_right_bin28",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2844,7 +2844,7 @@
     "name": "lbp_bottom_right_bin29",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2852,7 +2852,7 @@
     "name": "lbp_bottom_right_bin30",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2860,7 +2860,7 @@
     "name": "lbp_bottom_right_bin31",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2868,7 +2868,7 @@
     "name": "lbp_bottom_right_bin32",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2876,7 +2876,7 @@
     "name": "lbp_bottom_right_bin33",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2884,7 +2884,7 @@
     "name": "lbp_bottom_right_bin34",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2892,7 +2892,7 @@
     "name": "lbp_bottom_right_bin35",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2900,7 +2900,7 @@
     "name": "lbp_bottom_right_bin36",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2908,7 +2908,7 @@
     "name": "lbp_bottom_right_bin37",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2916,7 +2916,7 @@
     "name": "lbp_bottom_right_bin38",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2924,7 +2924,7 @@
     "name": "lbp_bottom_right_bin39",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2932,7 +2932,7 @@
     "name": "lbp_bottom_right_bin40",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2940,7 +2940,7 @@
     "name": "lbp_bottom_right_bin41",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2948,7 +2948,7 @@
     "name": "lbp_bottom_right_bin42",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2956,7 +2956,7 @@
     "name": "lbp_bottom_right_bin43",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2964,7 +2964,7 @@
     "name": "lbp_bottom_right_bin44",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2972,7 +2972,7 @@
     "name": "lbp_bottom_right_bin45",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2980,7 +2980,7 @@
     "name": "lbp_bottom_right_bin46",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2988,7 +2988,7 @@
     "name": "lbp_bottom_right_bin47",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -2996,7 +2996,7 @@
     "name": "lbp_bottom_right_bin48",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3004,7 +3004,7 @@
     "name": "lbp_bottom_right_bin49",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3012,7 +3012,7 @@
     "name": "lbp_bottom_right_bin50",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3020,7 +3020,7 @@
     "name": "lbp_bottom_right_bin51",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3028,7 +3028,7 @@
     "name": "lbp_bottom_right_bin52",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3036,7 +3036,7 @@
     "name": "lbp_bottom_right_bin53",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3044,7 +3044,7 @@
     "name": "lbp_bottom_right_bin54",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3052,7 +3052,7 @@
     "name": "lbp_bottom_right_bin55",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3060,7 +3060,7 @@
     "name": "lbp_bottom_right_bin56",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3068,7 +3068,7 @@
     "name": "lbp_bottom_right_bin57",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3076,7 +3076,7 @@
     "name": "lbp_bottom_right_bin58",
     "method": "Handcrafted_LBP",
     "how_computed": "Uniform LBP (P=8, R=1) on bottom_right",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3084,7 +3084,7 @@
     "name": "glcm_d1_a0_contrast",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM contrast, d=1, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3092,7 +3092,7 @@
     "name": "glcm_d1_a0_homogeneity",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM homogeneity, d=1, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3100,7 +3100,7 @@
     "name": "glcm_d1_a0_energy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM energy, d=1, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3108,7 +3108,7 @@
     "name": "glcm_d1_a0_correlation",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM correlation, d=1, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3116,7 +3116,7 @@
     "name": "glcm_d1_a0_entropy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM entropy, d=1, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3124,7 +3124,7 @@
     "name": "glcm_d1_a45_contrast",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM contrast, d=1, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3132,7 +3132,7 @@
     "name": "glcm_d1_a45_homogeneity",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM homogeneity, d=1, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3140,7 +3140,7 @@
     "name": "glcm_d1_a45_energy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM energy, d=1, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3148,7 +3148,7 @@
     "name": "glcm_d1_a45_correlation",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM correlation, d=1, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3156,7 +3156,7 @@
     "name": "glcm_d1_a45_entropy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM entropy, d=1, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3164,7 +3164,7 @@
     "name": "glcm_d1_a90_contrast",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM contrast, d=1, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3172,7 +3172,7 @@
     "name": "glcm_d1_a90_homogeneity",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM homogeneity, d=1, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3180,7 +3180,7 @@
     "name": "glcm_d1_a90_energy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM energy, d=1, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3188,7 +3188,7 @@
     "name": "glcm_d1_a90_correlation",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM correlation, d=1, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3196,7 +3196,7 @@
     "name": "glcm_d1_a90_entropy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM entropy, d=1, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3204,7 +3204,7 @@
     "name": "glcm_d1_a135_contrast",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM contrast, d=1, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3212,7 +3212,7 @@
     "name": "glcm_d1_a135_homogeneity",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM homogeneity, d=1, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3220,7 +3220,7 @@
     "name": "glcm_d1_a135_energy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM energy, d=1, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3228,7 +3228,7 @@
     "name": "glcm_d1_a135_correlation",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM correlation, d=1, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3236,7 +3236,7 @@
     "name": "glcm_d1_a135_entropy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM entropy, d=1, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3244,7 +3244,7 @@
     "name": "glcm_d2_a0_contrast",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM contrast, d=2, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3252,7 +3252,7 @@
     "name": "glcm_d2_a0_homogeneity",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM homogeneity, d=2, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3260,7 +3260,7 @@
     "name": "glcm_d2_a0_energy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM energy, d=2, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3268,7 +3268,7 @@
     "name": "glcm_d2_a0_correlation",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM correlation, d=2, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3276,7 +3276,7 @@
     "name": "glcm_d2_a0_entropy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM entropy, d=2, angle=0",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3284,7 +3284,7 @@
     "name": "glcm_d2_a45_contrast",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM contrast, d=2, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3292,7 +3292,7 @@
     "name": "glcm_d2_a45_homogeneity",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM homogeneity, d=2, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3300,7 +3300,7 @@
     "name": "glcm_d2_a45_energy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM energy, d=2, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3308,7 +3308,7 @@
     "name": "glcm_d2_a45_correlation",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM correlation, d=2, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3316,7 +3316,7 @@
     "name": "glcm_d2_a45_entropy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM entropy, d=2, angle=45",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3324,7 +3324,7 @@
     "name": "glcm_d2_a90_contrast",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM contrast, d=2, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3332,7 +3332,7 @@
     "name": "glcm_d2_a90_homogeneity",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM homogeneity, d=2, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3340,7 +3340,7 @@
     "name": "glcm_d2_a90_energy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM energy, d=2, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3348,7 +3348,7 @@
     "name": "glcm_d2_a90_correlation",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM correlation, d=2, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3356,7 +3356,7 @@
     "name": "glcm_d2_a90_entropy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM entropy, d=2, angle=90",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3364,7 +3364,7 @@
     "name": "glcm_d2_a135_contrast",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM contrast, d=2, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3372,7 +3372,7 @@
     "name": "glcm_d2_a135_homogeneity",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM homogeneity, d=2, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3380,7 +3380,7 @@
     "name": "glcm_d2_a135_energy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM energy, d=2, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3388,7 +3388,7 @@
     "name": "glcm_d2_a135_correlation",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM correlation, d=2, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   },
   {
@@ -3396,7 +3396,7 @@
     "name": "glcm_d2_a135_entropy",
     "method": "Handcrafted_GLCM",
     "how_computed": "16-level GLCM entropy, d=2, angle=135",
-    "preprocessing": "resize_96x96",
+    "preprocessing": "resize_96x96+gaussian_k3_sigma1.0",
     "resolution": "96x96"
   }
 ]

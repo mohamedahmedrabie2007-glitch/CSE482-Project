@@ -5,6 +5,7 @@ import time
 import cv2
 import numpy as np
 from color_texture import extract_colour, extract_lbp, extract_glcm, build_feature_dict
+from preprocessing import gaussian_filter
 
 
 def load_split_csv(csv_path):
@@ -73,4 +74,8 @@ def main(size=96, prep_fn=None, prep_desc="resize_96x96"):
 
 
 if __name__ == "__main__":
-    main()    
+    main(
+        size=96,
+        prep_fn=lambda im: gaussian_filter(im, k=3, sigma=1.0),
+        prep_desc="resize_96x96+gaussian_k3_sigma1.0",
+    )  

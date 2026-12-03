@@ -1,0 +1,28 @@
+{
+  "splits": {
+    "train": {
+      "rows": 2944,
+      "cols": 5829
+    },
+    "val": {
+      "rows": 736,
+      "cols": 5829
+    },
+    "test": {
+      "rows": 3669,
+      "cols": 5829
+    }
+  },
+  "memory_mb": {
+    "train": 65.462,
+    "val": 16.366,
+    "test": 81.583,
+    "total": 163.411
+  },
+  "dims": {
+    "handcrafted": 4961,
+    "backbone": 768,
+    "bovw": 100,
+    "all": 5829
+  }
+}
