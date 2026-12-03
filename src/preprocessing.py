@@ -2,11 +2,6 @@ import numpy as np
 import cv2
 import matplotlib.pyplot as plt
 
-img = cv2.imread("data/images/Abyssinian_128.jpg")
-img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
-print(img.shape, img.dtype)
-
-
 def mean_filter(img, k=3):
     H, W = img.shape[:2]
     pad = k // 2
@@ -155,28 +150,49 @@ def resize_image(img, target_size=(128, 128)):
         return np.clip(np.round(resized), 0, 255).astype(np.uint8)
     return resized.astype(np.float32)
 
+def plot_intensity_hist(ax, image):
+    if image.dtype == np.uint8:
+        gray = cv2.cvtColor(image, cv2.COLOR_RGB2GRAY) if image.ndim == 3 else image
+        hist = np.bincount(gray.ravel(), minlength=256)
+        ax.plot(range(256), hist, color="black", linewidth=1.2)
+        ax.set_xlim(0, 255)
+        ax.set_xlabel("Intensity (0–255)")
+    else:
+        ax.hist(image.ravel(), bins=64, color="black", alpha=0.8)
+        ax.set_xlabel("Normalized Intensity")
+    ax.set_ylabel("Pixel Count")
+
 if __name__ == "__main__":
     img = cv2.imread("data/images/Abyssinian_128.jpg")
     img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
     print(img.shape, img.dtype)
 
-    mean_img = mean_filter(img, k=5)
-    median_img = median_filter(img, k=5)
-    gaussian_img = gaussian_filter(img, k=5, sigma=1.5)
+    filter_k = 5
+    gauss_sigma = 1.5
+    gamma_val = 0.7
+    sizes = [(128, 128), (96, 96), (64, 64)]
+
+    mean_img = mean_filter(img, k=filter_k)
+    median_img = median_filter(img, k=filter_k)
+    gaussian_img = gaussian_filter(img, k=5, sigma=gauss_sigma)
     contrast_img = contrast_stretching(img, s_min=0, s_max=255)
-    gamma_img = gamma_correction(img, gamma=0.7)
+    gamma_img = gamma_correction(img, gamma=gamma_val)
     histogram_img = histogram_equalization(img)
 
     # Window 1: Spatial Filters
-    fig1, axes1 = plt.subplots(1, 4, figsize=(20, 5))
-    axes1[0].imshow(img)
-    axes1[0].set_title("Original")
-    axes1[1].imshow(mean_img)
-    axes1[1].set_title("Mean Filter (k=5)")
-    axes1[2].imshow(median_img)
-    axes1[2].set_title("Median Filter (k=5)")
-    axes1[3].imshow(gaussian_img)
-    axes1[3].set_title("Gaussian Filter (k=5, sigma=1.5)")
+    fig1, axes1 = plt.subplots(2, 2, figsize=(20, 5))
+    axes1[0, 0].imshow(img)
+    axes1[0, 0].set_title("Original")
+    axes1[0, 1].imshow(mean_img)
+    axes1[0, 1].set_title("Mean Filter (k=5)")
+    axes1[1, 0].imshow(median_img)
+    axes1[1, 0].set_title("Median Filter (k=5)")
+    axes1[1, 1].imshow(gaussian_img)
+    axes1[1, 1].set_title("Gaussian Filter (k=5, sigma=1.5)")
+    plot_intensity_hist(axes1[0, 0], img)
+    plot_intensity_hist(axes1[0, 1], mean_img)
+    plot_intensity_hist(axes1[1, 0], median_img)
+    plot_intensity_hist(axes1[1, 1], gaussian_img)
     fig1.savefig("results/filter_comparison.png")
 
     # Window 2: Contrast Stretching
@@ -188,12 +204,20 @@ if __name__ == "__main__":
     fig2.savefig("results/contrast_stretching.png")
 
     # Window 3: Gamma Correction
-    fig3, axes3 = plt.subplots(1, 2, figsize=(10, 5))
-    axes3[0].imshow(img)
-    axes3[0].set_title("Original")
-    axes3[1].imshow(gamma_img)
-    axes3[1].set_title("Gamma Correction (gamma=1.0)")
-    fig3.savefig("results/gamma_correction.png")
+    fig3, axes3 = plt.subplots(2, 2, figsize=(10, 8))
+
+    axes3[0, 0].imshow(img)
+    axes3[0, 0].set_title("Original")
+    axes3[0, 0].axis("off")
+    plot_intensity_hist(axes3[1, 0], img)
+
+    axes3[0, 1].imshow(gamma_img)
+    axes3[0, 1].set_title(f"Gamma Correction (gamma={gamma_val})")
+    axes3[0, 1].axis("off")
+    plot_intensity_hist(axes3[1, 1], gamma_img)
+
+    fig3.tight_layout()
+    fig3.savefig("results/gamma_correction.png", dpi=150)
 
     # Window 4: Histogram Equalization
     fig4, axes4 = plt.subplots(1, 2, figsize=(10, 5))

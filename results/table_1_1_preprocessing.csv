@@ -1,0 +1,11 @@
+config,category,resolution,val_acc_1nn,feature_count,ms_per_image
+baseline_96x96,Baseline,96x96,0.1019,4961,5.207
+filter_mean_k3,Filtering,96x96,0.1277,4961,45.947
+filter_gaussian_k3,Filtering,96x96,0.1413,4961,38.027
+filter_median_k3,Filtering,96x96,0.1332,4961,141.842
+contrast_stretching,Contrast,96x96,0.1073,4961,4.961
+hist_equalization,Contrast,96x96,0.1033,4961,4.854
+norm_minmax_hsv,Normalisation,96x96,0.1114,4961,4.963
+norm_minmax_gray,Normalisation,96x96,0.1019,4961,5.188
+resize_128x128,Resizing,128x128,0.0788,8705,8.06
+resize_64x64,Resizing,64x64,0.1386,2369,6.126
