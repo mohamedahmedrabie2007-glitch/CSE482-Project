@@ -1,0 +1,19 @@
+{
+  "package": "mrmr_selection",
+  "version": "0.2.8",
+  "function": "mrmr_classif(X, y, K) with default settings",
+  "relevance": "ANOVA F-statistic between each feature and the breed label (relevance='f')",
+  "redundancy": "absolute Pearson correlation with each already-selected feature (redundancy='c')",
+  "combination": "ratio: score = relevance / mean(redundancy with selected features) (denominator='mean')",
+  "fitted_on": "TRAIN only",
+  "constant_train_columns_dropped": 0,
+  "classifier": "K-NN from src/knn.py, K=15, cosine, TRAIN standardisation (Table 1.3 setting for ALL)",
+  "classifier_input": "original values of the selected ALL columns",
+  "k_candidates": [
+    20,
+    50,
+    100
+  ],
+  "chosen_k": 100,
+  "chosen_by": "VAL accuracy; TEST not used for any decision"
+}

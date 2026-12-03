@@ -1,0 +1,53 @@
+{
+  "colour": {
+    "k": 5,
+    "metric": "euclidean",
+    "val_acc": 0.125
+  },
+  "lbp": {
+    "k": 3,
+    "metric": "cosine",
+    "val_acc": 0.1576
+  },
+  "glcm": {
+    "k": 9,
+    "metric": "euclidean",
+    "val_acc": 0.0707
+  },
+  "hog": {
+    "k": 3,
+    "metric": "cosine",
+    "val_acc": 0.1467
+  },
+  "pooled_hog": {
+    "k": 5,
+    "metric": "cosine",
+    "val_acc": 0.1019
+  },
+  "handcrafted": {
+    "k": 3,
+    "metric": "cosine",
+    "val_acc": 0.1549
+  },
+  "backbone": {
+    "k": 15,
+    "metric": "cosine",
+    "val_acc": 0.9198
+  },
+  "bovw": {
+    "k": 15,
+    "metric": "cosine",
+    "val_acc": 0.087
+  },
+  "all": {
+    "k": 15,
+    "metric": "cosine",
+    "val_acc": 0.7038
+  },
+  "_info": {
+    "selection": "highest VAL accuracy; ties -> higher VAL macro-F1 -> smaller K -> euclidean",
+    "standardisation": "per feature, TRAIN mean/std only",
+    "test_used_for_decisions": false,
+    "hardware": "Windows AMD64 (AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD)"
+  }
+}

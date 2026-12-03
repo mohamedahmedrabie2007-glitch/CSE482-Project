@@ -162,99 +162,136 @@ def plot_intensity_hist(ax, image):
         ax.set_xlabel("Normalized Intensity")
     ax.set_ylabel("Pixel Count")
 
+# ---------------------------------------------------------------------------
+# Figures: example images and their histograms before and after each step
+# ---------------------------------------------------------------------------
+# TRAIN images from three different breeds. Every step is shown at the working
+# resolution used for the handcrafted features (96x96, from-scratch bilinear resize),
+# with the same settings as the preprocessing ablation (filters k=3, Gaussian sigma=1.0).
+EXAMPLE_IMAGES = [
+    "data/images/Abyssinian_128.jpg",
+    "data/images/beagle_101.jpg",
+    "data/images/Persian_101.jpg",
+]
+WORK_SIZE = (96, 96)
+
+
+def load_rgb(path):
+    bgr = cv2.imread(path)
+    if bgr is None:
+        raise FileNotFoundError(f"Could not read {path}. Run from the repo root with data/images/ present.")
+    return cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+
+
+def show_image(ax, image, title=None):
+    if image.ndim == 2:
+        ax.imshow(image, cmap="gray")
+    else:
+        ax.imshow(image)
+    if title:
+        ax.set_title(title, fontsize=10)
+    ax.axis("off")
+
+
+def before_after_figure(originals, steps, save_path, suptitle, prepare=None):
+    """
+    One image row and one histogram row per example image.
+    Columns: the original, then one column per (label, function) in `steps`.
+    `prepare` is applied to each original first (e.g. resizing to the working size);
+    the resizing figure passes prepare=None so each step starts from the full image.
+    """
+    n_cols = 1 + len(steps)
+    n_rows = 2 * len(originals)
+    fig, axes = plt.subplots(n_rows, n_cols, figsize=(3.2 * n_cols, 2.6 * n_rows))
+    for i, original in enumerate(originals):
+        base = prepare(original) if prepare is not None else original
+        img_row, hist_row = axes[2 * i], axes[2 * i + 1]
+
+        show_image(img_row[0], base, "Original" if i == 0 else None)
+        plot_intensity_hist(hist_row[0], base)
+
+        for j, (label, fn) in enumerate(steps, start=1):
+            out = fn(base)
+            show_image(img_row[j], out, label if i == 0 else None)
+            plot_intensity_hist(hist_row[j], out)
+
+    fig.suptitle(suptitle, fontsize=13)
+    fig.tight_layout()
+    fig.savefig(save_path, dpi=150)
+    plt.close(fig)
+    print(f"Saved {save_path}")
+
+
+def to_work_size(img):
+    return resize_image(img, target_size=WORK_SIZE)
+
+
 if __name__ == "__main__":
-    img = cv2.imread("data/images/Abyssinian_128.jpg")
-    img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
-    print(img.shape, img.dtype)
-
-    filter_k = 5
-    gauss_sigma = 1.5
+    originals = [load_rgb(p) for p in EXAMPLE_IMAGES]
     gamma_val = 0.7
-    sizes = [(128, 128), (96, 96), (64, 64)]
 
-    mean_img = mean_filter(img, k=filter_k)
-    median_img = median_filter(img, k=filter_k)
-    gaussian_img = gaussian_filter(img, k=5, sigma=gauss_sigma)
-    contrast_img = contrast_stretching(img, s_min=0, s_max=255)
-    gamma_img = gamma_correction(img, gamma=gamma_val)
-    histogram_img = histogram_equalization(img)
+    # 1) Filtering
+    before_after_figure(
+        originals,
+        [
+            ("Mean filter (k=3)", lambda im: mean_filter(im, k=3)),
+            ("Gaussian filter (k=3, sigma=1.0)", lambda im: gaussian_filter(im, k=3, sigma=1.0)),
+            ("Median filter (k=3)", lambda im: median_filter(im, k=3)),
+        ],
+        "results/filter_comparison.png",
+        "Filtering at 96x96: images and grey-level histograms",
+        prepare=to_work_size,
+    )
 
-    # Window 1: Spatial Filters
-    fig1, axes1 = plt.subplots(2, 2, figsize=(20, 5))
-    axes1[0, 0].imshow(img)
-    axes1[0, 0].set_title("Original")
-    axes1[0, 1].imshow(mean_img)
-    axes1[0, 1].set_title("Mean Filter (k=5)")
-    axes1[1, 0].imshow(median_img)
-    axes1[1, 0].set_title("Median Filter (k=5)")
-    axes1[1, 1].imshow(gaussian_img)
-    axes1[1, 1].set_title("Gaussian Filter (k=5, sigma=1.5)")
-    plot_intensity_hist(axes1[0, 0], img)
-    plot_intensity_hist(axes1[0, 1], mean_img)
-    plot_intensity_hist(axes1[1, 0], median_img)
-    plot_intensity_hist(axes1[1, 1], gaussian_img)
-    fig1.savefig("results/filter_comparison.png")
+    # 2) Contrast stretching
+    before_after_figure(
+        originals,
+        [("Contrast stretching (0-255)", lambda im: contrast_stretching(im, s_min=0, s_max=255))],
+        "results/contrast_stretching.png",
+        "Contrast stretching at 96x96: images and grey-level histograms",
+        prepare=to_work_size,
+    )
 
-    # Window 2: Contrast Stretching
-    fig2, axes2 = plt.subplots(1, 2, figsize=(10, 5))
-    axes2[0].imshow(img)
-    axes2[0].set_title("Original")
-    axes2[1].imshow(contrast_img)
-    axes2[1].set_title("Contrast Stretching")
-    fig2.savefig("results/contrast_stretching.png")
+    # 3) Histogram equalisation
+    before_after_figure(
+        originals,
+        [("Histogram equalisation (Y channel)", histogram_equalization)],
+        "results/histogram_equalization.png",
+        "Histogram equalisation at 96x96: images and grey-level histograms",
+        prepare=to_work_size,
+    )
 
-    # Window 3: Gamma Correction
-    fig3, axes3 = plt.subplots(2, 2, figsize=(10, 8))
+    # 4) Gamma correction (extra step, not required by the assignment)
+    before_after_figure(
+        originals,
+        [(f"Gamma correction (gamma={gamma_val})", lambda im: gamma_correction(im, gamma=gamma_val))],
+        "results/gamma_correction.png",
+        "Gamma correction at 96x96: images and grey-level histograms",
+        prepare=to_work_size,
+    )
 
-    axes3[0, 0].imshow(img)
-    axes3[0, 0].set_title("Original")
-    axes3[0, 0].axis("off")
-    plot_intensity_hist(axes3[1, 0], img)
+    # 5) Per-image intensity normalisation (outputs are float, so histograms use normalised units)
+    before_after_figure(
+        originals,
+        [
+            ("Min-max (grey)", lambda im: normalize_image(im, color_space="gray", method="minmax")),
+            ("Z-score (grey)", lambda im: normalize_image(im, color_space="gray", method="zscore")),
+            ("Min-max (HSV V channel)",
+             lambda im: normalize_image(im, color_space="hsv", method="minmax")[:, :, 2]),
+            ("Z-score (HSV V channel)",
+             lambda im: normalize_image(im, color_space="hsv", method="zscore")[:, :, 2]),
+        ],
+        "results/normalization.png",
+        "Per-image intensity normalisation at 96x96: images and histograms",
+        prepare=to_work_size,
+    )
 
-    axes3[0, 1].imshow(gamma_img)
-    axes3[0, 1].set_title(f"Gamma Correction (gamma={gamma_val})")
-    axes3[0, 1].axis("off")
-    plot_intensity_hist(axes3[1, 1], gamma_img)
-
-    fig3.tight_layout()
-    fig3.savefig("results/gamma_correction.png", dpi=150)
-
-    # Window 4: Histogram Equalization
-    fig4, axes4 = plt.subplots(1, 2, figsize=(10, 5))
-    axes4[0].imshow(img)
-    axes4[0].set_title("Original")
-    axes4[1].imshow(histogram_img)
-    axes4[1].set_title("Histogram Equalization")
-    fig4.savefig("results/histogram_equalization.png")
-
-   # Window 5: Image Normalization
-    fig5, axes5 = plt.subplots(1, 5, figsize=(15, 5))
-
-    axes5[0].imshow(img)
-    axes5[0].set_title("Original")
-
-    axes5[1].imshow(normalize_image(img, color_space="gray", method="minmax"), cmap="gray")
-    axes5[1].set_title("Min-Max (Gray)")
-
-    axes5[2].imshow(normalize_image(img, color_space="hsv", method="minmax")[:, :, 2], cmap="gray")
-    axes5[2].set_title("Min-Max (HSV - V)")
-
-    axes5[3].imshow(normalize_image(img, color_space="gray", method="zscore"), cmap="gray")
-    axes5[3].set_title("Z-Score (Gray)")
-
-    axes5[4].imshow(normalize_image(img, color_space="hsv", method="zscore")[:, :, 2], cmap="gray")
-    axes5[4].set_title("Z-Score (HSV - V)")
-
-    fig5.savefig("results/normalization.png")
-
-    # Window 6: Image Resizing
-    fig6, axes6 = plt.subplots(1, 2, figsize=(10, 5))
-    axes6[0].imshow(img)
-    axes6[0].set_title("Original")
-    axes6[1].imshow(resize_image(img, target_size=(128, 128)))
-    axes6[1].set_title("Resized (128x128)")
-    fig6.savefig("results/resizing.png")
-    
-    plt.show()
-
-
+    # 6) Resizing: each size is made from the full-resolution image
+    before_after_figure(
+        originals,
+        [(f"{h}x{w}", (lambda im, s=(h, w): resize_image(im, target_size=s)))
+         for (h, w) in [(128, 128), (96, 96), (64, 64)]],
+        "results/resizing.png",
+        "Resizing (bilinear, from scratch): images and grey-level histograms",
+        prepare=None,
+    )

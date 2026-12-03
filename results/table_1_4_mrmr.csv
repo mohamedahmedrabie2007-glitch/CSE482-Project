@@ -1,0 +1,4 @@
+k_features,val_acc,val_macro_f1,test_acc,test_macro_f1,selection_time_s,prediction_ms_per_image,n_Handcrafted_Colour,n_Handcrafted_LBP,n_Handcrafted_GLCM,n_Handcrafted_HOG,n_Handcrafted_Pooled_HOG,n_Backbone_Swin_Tiny,n_BoVW (SIFT + k-means),chosen
+20,0.8261,0.8216,0.8089,0.8029,17.02,0.06,0,0,0,0,0,20,0,False
+50,0.8859,0.8844,0.8724,0.8693,25.01,0.061,0,0,0,0,0,50,0,False
+100,0.9117,0.9112,0.8932,0.8902,46.68,0.063,0,0,0,0,0,100,0,True
