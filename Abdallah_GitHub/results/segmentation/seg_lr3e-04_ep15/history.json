@@ -1,0 +1,67 @@
+{
+  "config": {
+    "run_name": "seg_lr3e-04_ep15",
+    "lr": 0.0003,
+    "epochs": 15,
+    "batch_size": 16,
+    "patience": 4,
+    "seed": 42,
+    "encoder": "resnet34",
+    "weights": "imagenet",
+    "optimizer": "Adam",
+    "loss": "CrossEntropyLoss",
+    "augmentation": "horizontal flip (train only)",
+    "image_size": 256,
+    "classes": [
+      "pet",
+      "background",
+      "border"
+    ],
+    "train_size": 2944,
+    "val_size": 736,
+    "params": 24436659,
+    "device": "cuda",
+    "gpu": "Tesla T4"
+  },
+  "best_epoch": 5,
+  "best_val_loss": 0.20160091247247613,
+  "epochs_run": 9,
+  "stopped_early": true,
+  "train_time_s": 485.33316564559937,
+  "history": {
+    "train_loss": [
+      0.37530622185896273,
+      0.23206668784436973,
+      0.21996547913421755,
+      0.19593214219355065,
+      0.1837452385250641,
+      0.17066184589234384,
+      0.1662525702672808,
+      0.16172941976591296,
+      0.1621069632794546
+    ],
+    "val_loss": [
+      0.2310534615231597,
+      0.24892665996499683,
+      0.2033513253149779,
+      0.23910974743573563,
+      0.20160091247247613,
+      0.20961644208949545,
+      0.21460970588352368,
+      0.21764120038436807,
+      0.20168086530073828
+    ],
+    "epoch_time_s": [
+      55.32404160499573,
+      53.49064660072327,
+      52.10320973396301,
+      53.983198404312134,
+      54.7135124206543,
+      53.33037352561951,
+      53.44160985946655,
+      55.3640878200531,
+      52.963005781173706
+    ]
+  },
+  "checkpoint": "/content/local_seg/results/segmentation/seg_lr3e-04_ep15/best_model.pt"
+}

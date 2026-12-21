@@ -1,0 +1,4 @@
+run_name,model_name,split,lr,epochs_max,best_epoch,patience,seed,mean_iou,iou_pet,iou_background,iou_border,pixel_accuracy,train_time_sec,inference_time_sec,ms_per_image,num_images,is_best_val,checkpoint_path
+seg_lr1e-04_ep15,unet_resnet34,VAL,0.0001,15,7,4,42,0.800531,0.887209,0.940679,0.573704,0.934563,596.995,2.902,3.943,736,True,/content/local_seg/results/segmentation/seg_lr1e-04_ep15/best_model.pt
+seg_lr3e-04_ep15,unet_resnet34,VAL,0.0003,15,5,4,42,0.779405,0.863793,0.926663,0.54776,0.923088,492.796,2.879,3.911,736,False,/content/local_seg/results/segmentation/seg_lr3e-04_ep15/best_model.pt
+seg_lr1e-03_ep15,unet_resnet34,VAL,0.001,15,8,4,42,0.759834,0.848128,0.917264,0.51411,0.916417,657.341,3.501,4.757,736,False,/content/local_seg/results/segmentation/seg_lr1e-03_ep15/best_model.pt
