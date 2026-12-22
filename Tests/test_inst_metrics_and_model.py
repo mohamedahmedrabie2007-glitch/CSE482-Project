@@ -65,6 +65,20 @@ def test_maskrcnn_heads_and_forward():
     assert len(out) == 2 and out[0]["masks"].shape[1:] == (1, 128, 128)
     info = describe_maskrcnn(model, pretrained=False)
     assert info["params_M"] > 40 and "roi_heads.mask_predictor" in info["parts"]
+    assert info["frozen_backbone_parts"] == [] and info["trainable_params_M"] == info["params_M"]
+
+
+def test_describe_matches_torchvision_freezing():
+    # torchvision's own rule, applied by hand to a randomly initialised model, must match what describe reports
+    from torchvision.models.detection.backbone_utils import _resnet_fpn_extractor  # noqa: F401 (rule source)
+    model = build_maskrcnn(pretrained=False, num_classes=2, image_size=128)
+    for n, p in model.backbone.body.named_parameters():
+        if n.startswith(("conv1.", "bn1.", "layer1.")):
+            p.requires_grad_(False)
+    expected = sum(p.numel() for p in model.parameters() if p.requires_grad)
+    info = describe_maskrcnn(model, pretrained=True, trainable_backbone_layers=3)
+    assert info["frozen_backbone_parts"] == ["conv1", "bn1", "layer1"]
+    assert info["trainable_params_M"] == round(expected / 1e6, 3)
 
 
 if __name__ == "__main__":

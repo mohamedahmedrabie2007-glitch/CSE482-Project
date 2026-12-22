@@ -2,15 +2,20 @@
   "architecture": "Mask R-CNN, ResNet-50-FPN v2 (torchvision)",
   "weights": "MaskRCNN_ResNet50_FPN_V2_Weights.COCO_V1 (COCO val2017 box AP 47.4, mask AP 41.8)",
   "params_M": 45.88,
-  "trainable_params_M": 45.88,
+  "trainable_params_M": 45.655,
   "size_MB": 175.3,
-  "frozen_backbone_parts": [],
+  "frozen_backbone_parts": [
+    "conv1",
+    "bn1",
+    "layer1"
+  ],
+  "batchnorm": "ordinary BatchNorm2d (not frozen); statistics updated during training",
   "input": "list of 3 x 256 x 256 images in [0, 1] (normalised inside the model)",
   "output": "per image: boxes (N, 4), labels (N,), scores (N,), masks (N, 1, 256, 256) probabilities",
   "parts": {
     "backbone.body (ResNet-50)": {
       "params": 23508032,
-      "trainable_params": 23508032,
+      "trainable_params": 23282688,
       "init": "COCO-pretrained"
     },
     "backbone.fpn (feature pyramid)": {
