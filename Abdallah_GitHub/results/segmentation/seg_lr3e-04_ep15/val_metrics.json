@@ -1,0 +1,46 @@
+{
+  "mean_iou": 0.7794052538917402,
+  "pixel_accuracy": 0.9230877834817638,
+  "per_class_iou": {
+    "pet": 0.8637928881117634,
+    "background": 0.9266629556575587,
+    "border": 0.5477599179058985
+  },
+  "iou_pet": 0.8637928881117634,
+  "iou_background": 0.9266629556575587,
+  "iou_border": 0.5477599179058985,
+  "total_pixels": 48234496,
+  "num_batches": 46,
+  "run_name": "seg_lr3e-04_ep15",
+  "split": "VAL",
+  "best_epoch": 5,
+  "val_loss": 0.20160091247247613,
+  "num_images": 736,
+  "inference_time_sec": 2.8788,
+  "ms_per_image": 3.911,
+  "checkpoint_path": "/content/local_seg/results/segmentation/seg_lr3e-04_ep15/best_model.pt",
+  "config": {
+    "run_name": "seg_lr3e-04_ep15",
+    "lr": 0.0003,
+    "epochs": 15,
+    "batch_size": 16,
+    "patience": 4,
+    "seed": 42,
+    "encoder": "resnet34",
+    "weights": "imagenet",
+    "optimizer": "Adam",
+    "loss": "CrossEntropyLoss",
+    "augmentation": "horizontal flip (train only)",
+    "image_size": 256,
+    "classes": [
+      "pet",
+      "background",
+      "border"
+    ],
+    "train_size": 2944,
+    "val_size": 736,
+    "params": 24436659,
+    "device": "cuda",
+    "gpu": "Tesla T4"
+  }
+}
