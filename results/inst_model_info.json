@@ -61,5 +61,5 @@
   "detections_per_img": 10,
   "mask_threshold": 0.5,
   "seed": 42,
-  "hardware": "NVIDIA A100-SXM4-80GB"
+  "hardware": "NVIDIA L4"
 }
