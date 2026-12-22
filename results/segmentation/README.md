@@ -2,30 +2,19 @@
 
 Metrics, evaluation, visualization, hyperparameter tuning, and Table 2.2 results for the **Oxford-IIIT Pet** semantic segmentation task (`CSE480 / CSE482` Milestone 2), using **U-Net (ResNet34, ImageNet)** trained with pixel-wise Cross-Entropy Loss on the unchanged Milestone 1 splits (**2,944** train / **736** val / **3,669** test).
 
-## Folder Structure
+## Where the files are
 
 ```text
-Abdallah/
-├── src/
-│   ├── seg_metrics.py         # mIoU, per-class IoU, pixel accuracy, contract checks
-│   ├── seg_viz.py             # Colormap, prediction grids, curves, Table 2.2 writers
-│   ├── seg_eval.py            # Checkpoint eval, timing, single-TEST guard, .npz export
-│   └── seg_tune.py            # LR tuning loop on VAL + optional single TEST eval
-├── tests/
-│   └── test_seg_metrics.py    # 10 synthetic unit tests (all passing)
-├── notebooks/
-│   └── M2_Semantic_Segmentation_Person2.ipynb
-├── results/
-│   └── segmentation/
-│       ├── table_2_2_tuning_val.{csv,md}
-│       ├── table_2_2_final.{csv,md}
-│       ├── tuning_val_comparison.png
-│       ├── baseline/training_curves.png
-│       ├── seg_lr1e-04_ep15/  # Winning run (VAL + single TEST + test_predictions.npz)
-│       ├── seg_lr3e-04_ep15/  # VAL tuning run
-│       └── seg_lr1e-03_ep15/  # VAL tuning run
-├── .gitignore
-└── README.md
+src/seg_data.py, seg_model.py, seg_train.py   # dataset, U-Net, training loop (Person 1)
+src/seg_metrics.py                            # mIoU, per-class IoU, pixel accuracy, contract checks
+src/seg_viz.py                                # colormap, prediction grids, curves, Table 2.2 writers
+src/seg_eval.py                               # checkpoint eval, timing, single-TEST guard, .npz export
+src/seg_tune.py                               # LR tuning loop on VAL + optional single TEST eval
+src/make_semantic_pet_iou.py                  # test_predictions.npz -> results/seg_test_per_image_pet_iou.csv
+Tests/test_seg_metrics.py                     # 10 synthetic unit tests
+M2_Semantic_Segmentation_Person2.ipynb        # Colab notebook
+results/segmentation/                         # Table 2.2, curves, prediction grids, one folder per run
+    seg_lr1e-04_ep15/                         # winning run (VAL + single TEST + test_predictions.npz)
 ```
 
 ## Table 2.2 — Results Summary (Tesla T4, `seed=42`, `batch_size=16`, `patience=4`)
@@ -51,5 +40,5 @@ Abdallah/
 ## Quick Verification (no GPU needed)
 
 ```powershell
-python -m unittest discover -s tests -v
+python -m pytest Tests/test_seg_metrics.py -q
 ```

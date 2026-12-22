@@ -94,7 +94,7 @@ def _load_history_meta(run_dir):
 def parse_args():
     p = argparse.ArgumentParser(description="Evaluate a semantic segmentation checkpoint.")
     p.add_argument("--run_name", required=True)
-    p.add_argument("--seg_root", type=Path, default=Path(r"D:\Downloads\vision milestone 2\AHMED HATEM\CSE480_seg"))
+    p.add_argument("--seg_root", type=Path, default=Path(__file__).resolve().parents[1])
     p.add_argument("--results_root", type=Path, default=Path("results/segmentation"))
     p.add_argument("--checkpoint", type=Path, default=None); p.add_argument("--split", choices=["val", "test"], default="val")
     p.add_argument("--batch_size", type=int, default=8); p.add_argument("--num_workers", type=int, default=2)

@@ -1,7 +1,7 @@
 """Unit tests for Person 2 semantic segmentation modules (no dataset or Person 1 files needed).
 
-Run from `D:\\Downloads\\vision milestone 2\\Abdallah`:
-    python -m unittest discover -s tests -v
+Run from the repo root:
+    python -m pytest Tests/test_seg_metrics.py -q
 """
 
 from __future__ import annotations

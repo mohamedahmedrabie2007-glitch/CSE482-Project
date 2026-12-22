@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 from seg_viz import make_table_2_2_row, plot_training_curves, plot_tuning_comparison, save_table_2_2_markdown, write_results_csv
 
-DEFAULT_SEG_ROOT = Path(r"D:\Downloads\vision milestone 2\AHMED HATEM\CSE480_seg")
+DEFAULT_SEG_ROOT = Path(__file__).resolve().parents[1]  # repo root
 DEFAULT_LR_GRID, DEFAULT_EPOCH_GRID = [1e-4, 3e-4, 1e-3], [15, 25]
 
 # Detect supported CLI flags (hyphen or underscore) from `seg_train.py --help`
@@ -39,7 +39,7 @@ def parse_args():
     p = argparse.ArgumentParser(description="Tune LR and epochs for semantic segmentation on VAL.")
     p.add_argument("--seg_root", type=Path, default=DEFAULT_SEG_ROOT)
     p.add_argument("--train_script", type=Path, default=None)
-    p.add_argument("--eval_script", type=Path, default=Path("src/seg_eval.py"))
+    p.add_argument("--eval_script", type=Path, default=Path(__file__).resolve().parent / "seg_eval.py")
     p.add_argument("--results_root", type=Path, default=None)
     p.add_argument("--run_prefix", default="seg")
     p.add_argument("--lrs", type=float, nargs="+", default=DEFAULT_LR_GRID)
