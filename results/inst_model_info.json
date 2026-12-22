@@ -1,0 +1,60 @@
+{
+  "architecture": "Mask R-CNN, ResNet-50-FPN v2 (torchvision)",
+  "weights": "MaskRCNN_ResNet50_FPN_V2_Weights.COCO_V1 (COCO val2017 box AP 47.4, mask AP 41.8)",
+  "params_M": 45.88,
+  "trainable_params_M": 45.88,
+  "size_MB": 175.3,
+  "frozen_backbone_parts": [],
+  "input": "list of 3 x 256 x 256 images in [0, 1] (normalised inside the model)",
+  "output": "per image: boxes (N, 4), labels (N,), scores (N,), masks (N, 1, 256, 256) probabilities",
+  "parts": {
+    "backbone.body (ResNet-50)": {
+      "params": 23508032,
+      "trainable_params": 23508032,
+      "init": "COCO-pretrained"
+    },
+    "backbone.fpn (feature pyramid)": {
+      "params": 3346432,
+      "trainable_params": 3346432,
+      "init": "COCO-pretrained"
+    },
+    "rpn (region proposal network)": {
+      "params": 1184015,
+      "trainable_params": 1184015,
+      "init": "COCO-pretrained"
+    },
+    "roi_heads.box_head": {
+      "params": 15207424,
+      "trainable_params": 15207424,
+      "init": "COCO-pretrained"
+    },
+    "roi_heads.box_predictor": {
+      "params": 10250,
+      "trainable_params": 10250,
+      "init": "random (new)"
+    },
+    "roi_heads.mask_head": {
+      "params": 2361344,
+      "trainable_params": 2361344,
+      "init": "COCO-pretrained"
+    },
+    "roi_heads.mask_predictor": {
+      "params": 262914,
+      "trainable_params": 262914,
+      "init": "random (new)"
+    }
+  },
+  "chosen_lr": 0.02,
+  "chosen_epoch": 10,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "batch_size": 8,
+  "optimizer": "SGD + momentum, linear warm-up, cosine schedule",
+  "loss": "built-in multi-task loss (RPN objectness + RPN box + classifier + box regression + mask BCE)",
+  "targets": "one instance per image, class 'pet'; border merged into the mask; box = tight box around the mask",
+  "augmentation": "resize 256x256 (bilinear image, nearest mask), random horizontal flip (TRAIN only)",
+  "detections_per_img": 10,
+  "mask_threshold": 0.5,
+  "seed": 42,
+  "hardware": "NVIDIA A100-SXM4-80GB"
+}
