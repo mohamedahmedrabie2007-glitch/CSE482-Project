@@ -119,7 +119,7 @@ def evaluate(model, loader, device, mask_threshold: float = 0.5, per_image: bool
         metric.update(preds, gts)
         if per_image:
             for p, t in zip(preds, gts):
-                truth = t["masks"][0].numpy()
+                truth = t["masks"][0].numpy() if t["masks"].shape[0] > 0 else np.zeros(t["masks"].shape[1:], dtype=bool)
                 rows.append({
                     "pet_iou": binary_iou(top1_mask(p, truth.shape), truth),
                     "top_score": float(p["scores"].max()) if p["scores"].numel() else 0.0,

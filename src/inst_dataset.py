@@ -108,15 +108,26 @@ class PetInstanceDataset(Dataset):
         msk = tv_tensors.Mask(torch.from_numpy(mask.astype(np.uint8))[None])     # (1, H, W)
         img, msk = self.transform(img, msk)
         msk = msk.as_subclass(torch.Tensor)
-        box = mask_to_box(msk[0].bool())
-        target = {
-            "boxes": box[None],
-            "labels": torch.tensor([PET_LABEL], dtype=torch.int64),
-            "masks": msk,
-            "image_id": idx,
-            "area": msk.sum(dim=(1, 2)).to(torch.float32),
-            "iscrowd": torch.zeros(1, dtype=torch.int64),
-        }
+        if msk[0].any():
+            box = mask_to_box(msk[0].bool())
+            target = {
+                "boxes": box[None],
+                "labels": torch.tensor([PET_LABEL], dtype=torch.int64),
+                "masks": msk,
+                "image_id": idx,
+                "area": msk.sum(dim=(1, 2)).to(torch.float32),
+                "iscrowd": torch.zeros(1, dtype=torch.int64),
+            }
+        else:
+            h, w = msk.shape[1], msk.shape[2]
+            target = {
+                "boxes": torch.zeros((0, 4), dtype=torch.float32),
+                "labels": torch.zeros((0,), dtype=torch.int64),
+                "masks": torch.zeros((0, h, w), dtype=torch.uint8),
+                "image_id": idx,
+                "area": torch.zeros((0,), dtype=torch.float32),
+                "iscrowd": torch.zeros((0,), dtype=torch.int64),
+            }
         return img.as_subclass(torch.Tensor), target
 
 
